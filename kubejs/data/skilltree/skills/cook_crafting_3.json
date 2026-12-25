@@ -1,0 +1,44 @@
+{
+  "id": "skilltree:cook_crafting_3",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:max_mana",
+      "id": "d16e76d2-cae9-4981-93f3-2217a164ace9",
+      "name": "Skill",
+      "amount": 50.0,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.025,
+      "experience_source": "mobs"
+    },
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.25,
+      "experience_source": "ore"
+    }
+  ],
+  "directConnections": [
+    "skilltree:cook_crafting_notable_1"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/miner_subclass_1_mastery.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "title": "Class Enhancer",
+  "titleColor": "",
+  "positionX": 1.8614632E-14,
+  "positionY": -67.0,
+  "buttonSize": 16,
+  "isStartingPoint": false
+}

@@ -1,0 +1,19 @@
+#Enable or disable Boss Battle Mode.
+enabled = true
+#Maximum distance in blocks between a player and a boss while the player is in combat.
+#Range: 1 ~ 128
+distance = 64
+#List of boss entity IDs that can trigger the combat reset mechanic.
+bossList = ["minecraft:ender_dragon", "minecraft:warden", "minecraft:wither", "minecraft:elder_guardian"]
+#Select the combat mode.
+#
+#RPG: Boss restores 10% max health when an active participant dies.
+#MMORPG: Boss restores 10% max health when a participant dies,
+#or 100% if the last participant dies.
+#DARKSOULS: Boss restores 100% max health when a participant dies.
+#
+#A player enters combat by damaging the boss.
+#A player exits combat by moving beyond the configured distance.
+#Allowed Values: RPG, MMORPG, DARKSOULS
+mode = "RPG"
+

@@ -1,0 +1,380 @@
+#Kept by the mod: which version's preset lists the settings below were last written from (1 = version 1.0's). Leave it alone: at 0, a chosen preset (not Custom) is written once more with 1.0's values.
+#Range: 0 ~ 100
+presets_version = 1
+#Kept by the mod: the keys of this mod that shared a button with another mod's key when you were last told of it (in the chat, on entering a world). You are told again only when that changes. Empty it to be told again.
+key_conflicts_told = "key.xanders_dynamic_magic.magic_tree=key.apotheosis.toggle_radial_mining;key.xanders_dynamic_magic.magic_tree=key.apotheosis.world_tiers_arent_real"
+#Quality preset: HIGH, MEDIUM or LOW sets together the particle quality, the Shield bubble style, the cape's physics, the client light, the particle budget, the detail distances, the beam detail, the view-bending effects' quality and the cloth distances (1.0) (see the performance section). Changing any of those by hand makes it CUSTOM and keeps your values; choosing a preset again resets them.
+#Allowed Values: HIGH, MEDIUM, LOW, CUSTOM
+quality_preset = "HIGH"
+#Which update last brought this file's changed defaults up to date. Leave it alone: when it is lower than
+#the current update, defaults that changed and that you never set yourself are moved to the new values once.
+#Range: 0 ~ 1000
+client_config_revision = 4
+#How the spells' light is drawn beside other render mods: OFF = the mod's own soft light in the world (through its light mixins); ON = the plain way (no light mixins: glows are drawn
+#as bright quads and particles and nothing is added to block or entity light); AUTO = OFF. Since 1.0 the light stays on with a shader loader (Iris, Oculus) too: see client_light_shader_mode for how it behaves under a pack. Needs a restart.
+#Allowed Values: AUTO, ON, OFF
+compat_render_mode = "AUTO"
+#Whether the first-person hands are left to another mod: ON = this mod never poses the first-person hands (they are drawn the game's or the other mod's way, and only the
+#glow is added); OFF = this mod always poses them; AUTO = ON when Better Combat, Epic Fight or First Person Model is installed, else OFF.
+#Allowed Values: AUTO, ON, OFF
+compat_hand_poses = "AUTO"
+
+#Heads-up display.
+[hud]
+	#Render the Mana bar above the armor bar.
+	enabled = true
+	#Range: -500 ~ 500
+	offset_x = 0
+	#Range: -500 ~ 500
+	offset_y = 0
+	#When the blue Water bar shows: AUTO (when a Water spell is equipped: in a Spellbook, the Innate slot or on an imbued item in the inventory), ALWAYS or NEVER.
+	#Allowed Values: AUTO, ALWAYS, NEVER
+	water_bar = "AUTO"
+	#Where the blue Water bar stands (item 531): RIGHT (on the right, above the air bubbles, level with the Mana bar; while it shows, the Mana number stands to the left of the Mana bar and the Water number to the right of the Water bar) or LEFT (above the Mana bar, as before 1.0, with both numbers to the right of their bars).
+	#Allowed Values: RIGHT, LEFT
+	water_bar_side = "RIGHT"
+	#When the Mana bar shows: AUTO (while a spell is equipped: in a Spellbook, the Innate slot or on an imbued item in the inventory, and for a while after eating a Mana Crystal), ALWAYS or NEVER. It never shows while your maximum Mana is 0.
+	#Allowed Values: AUTO, ALWAYS, NEVER
+	mana_bar = "AUTO"
+	#With AUTO, how long the Mana bar shows after eating a Mana Crystal, in ticks (1200 = 60 seconds), even with no spell equipped.
+	#Range: 0 ~ 72000
+	mana_bar_crystal_show_ticks = 1200
+	#The look of the Mana bar (item 380): AETHER (a thin frameless stream of light with a glowing orb at its end and small dots for every 25 Mana) or CLASSIC (the boxed bar with tick marks). The Water bar and the Shield bar keep their boxes.
+	#Allowed Values: AETHER, CLASSIC
+	mana_bar_style = "AETHER"
+	#The Magic Tree's element pages move (item 533): a quiet pattern behind the spells of each page, in a six second loop (stars, embers, bubbles, wind, bolts, rings, mist, rays). It follows the particle quality: all of it on HIGH and ULTRA, half the particles and no flash on MEDIUM, a still page on LOW. Off: the pages are still.
+	tree_animation = true
+	#The Magic Tree's Lightning page flashes softly now and then (item 533): its bolts light up and a pale wash crosses the page behind the spells for a moment. Off: no flash.
+	tree_flashes = true
+	#The Magic Tree: how much of a locked element's page shows through its darkness, as a share of its brightness (1.0, item 784: 0.13; it was about 0.4). The glowing icon, its runes and the words to unlock it are never darkened, nor the title, the tabs, the frame and the experience bar.
+	#Range: 0.05 ~ 0.6
+	locked_page_darkness = 0.13
+	#The Mana bar and the Water bar react to your own casts (item 379): the spent part flashes in the spell's colour and shrinks away, a held spell lights the end of the fill, a charge lights its cost inside the bar, and a cast refused for lack of Mana or Water marks the missing part in red with a short shake. Off: the bars only glide to their new values. The lowest particle quality leaves out the embers, droplets, sparks and motes.
+	mana_bar_effects = true
+
+#Visuals (the mod's options page).
+[visual]
+	#Particle quality: LOW, MEDIUM, HIGH or ULTRA. Lower tiers reduce particle counts and skip distortion effects.
+	#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
+	particle_quality = "HIGH"
+	#The most ghost blocks drawn while Repair is held to show what it can mend, nearest the caster first (400; 0 turns the preview off; 1.0, item 522).
+	#Range: 0 ~ 800
+	repair_preview_blocks = 400
+	#Use vanilla particles for spells instead of the custom effects. Spells that emit light still do.
+	vanilla_particles = false
+	#Play casting animations (Player Animator).
+	cast_animations = true
+	#Color-blind-friendly shapes for danger and team indicators.
+	color_blind_indicators = false
+	#Draw the Shield spell as a solid bubble (off: a lighter particle version, for shader packs that dislike it).
+	shield_bubble_mesh = true
+	#Draw stream spell beams every frame from your hands, wand or staff (off: the older particle beams).
+	stream_frame_beams = true
+	#A tiny camera nudge on punches and slams.
+	camera_nudge = true
+	#During Shock, dim lightning arcs crackle along the edges of your screen.
+	shock_overlay = true
+	#While you are voided, purple void wisps swirl along the bottom of your screen.
+	voided_overlay = true
+	#The Shield's Perfect Block effect at the spot of the impact (heat haze, an air pop, a pulse ring, a glow, sparks, launch rings, an aim line, the light the sent-back projectile carries and, in first person, a pulse round the edges of the screen): FULL, REDUCED (no sparks, launch rings, edge pulse or camera nudge) or OFF (the glow only).
+	#Allowed Values: FULL, REDUCED, OFF
+	shield_perfect_effect = "FULL"
+	#Show other players' chosen spell colours, for an element or a single spell (off: their spells in the default colours; your own choices still show).
+	use_custom_spell_colors = true
+	#Fire Bolt: how dense its flames and sparks are (1.0 = the 0.4.0 look, 2.0 = twice as many). The particle quality setting still applies.
+	#Range: 0.5 ~ 4.0
+	fire_bolt_density = 2.0
+	#The flash of light on your screen when a Lightning Strike strikes near you: FULL, REDUCED (fainter) or OFF.
+	#Allowed Values: FULL, REDUCED, OFF
+	lightning_flash = "FULL"
+	#The screen shake of Earthquake and the view dip of Rupture: FULL, REDUCED (gentler) or OFF.
+	#Allowed Values: FULL, REDUCED, OFF
+	earth_screen_shake = "FULL"
+	#Rupture: the height of the wave of ground blocks at its crest, in blocks (the line and the ring). 0 draws no blocks, only the dust.
+	#Range: 0.0 ~ 2.0
+	rupture_wave_height = 1.0
+	#Arcane Beam: how thick its jet of light is drawn, its core, body and glow together (3 = the standard look, twice as thick as the 0.5.2 beam at 3; 1.5 = half as thick). Its hit is not changed.
+	#Range: 0.5 ~ 6.0
+	arcane_beam_thickness = 3.0
+	#A choked player's hand goes back to the neck this many ticks after it was last used (20 = one second).
+	#Range: 0 ~ 200
+	choke_hand_resume_ticks = 20
+	#How much bigger the Shock effects on your own screen are drawn while you look through your own eyes (1 = the 0.5.1 size). Their brightness is not changed.
+	#Range: 0.5 ~ 3.0
+	shock_first_person_scale = 1.5
+	#How much bigger the Voided effects on your own screen are drawn while you look through your own eyes (1 = the 0.5.1 size). Their brightness is not changed.
+	#Range: 0.5 ~ 3.0
+	voided_first_person_scale = 1.5
+	#Screen shake from this mod's spells: Fire Bolt's kick, the clash rumble, Earthquake and Rupture, and the small nudges on punches, slams and Shield blocks. Off: none of them moves your view.
+	screen_shake = true
+	#With Vivecraft in VR: the controllers vibrate as a spell starts, is fully charged, is let go, and as you catch something with Redirect or Absorb.
+	vr_haptics = true
+	#Fire Bolt: how strong the kick of your own view is as the fire leaves your fist (0 turns it off). Your aim never moves.
+	#Range: 0.0 ~ 3.0
+	fire_bolt_shake_strength = 1.0
+	#Fire Bolt: how many times stronger the kick is when the punch hits a being or a block within its reach (it also lasts a little longer).
+	#Range: 1.0 ~ 4.0
+	fire_bolt_shake_hit_multiplier = 1.5
+	#A Perfect Block with the Shield spell plays a parry: the guarding arm snaps toward the blow and eases back into the Shield's pose.
+	shield_perfect_pose = true
+	#How long that parry takes, in ticks (8: a quarter snapping out, a quarter held, half easing back).
+	#Range: 2 ~ 40
+	perfect_pose_ticks = 8
+	#The Shield spell's Perfect Block plays its sound: since round 8 (0.9) (item 353) the Shield's own hit sound, shield_hit (an airy, deep bubble thud), as for every hit on the dome. Off: no Perfect Block sound.
+	shield_perfect_sound = true
+	#The Shield spell's Perfect Block plays the second sound made for it in item 284 (a crystal pulse: one struck-glass ping with a quick upward sweep) instead of the Shield's hit sound (shield_hit, item 353).
+	shield_perfect_sound_alt = false
+	#The Shield spell's Perfect Block plays the 0.5.3 layered impact from the game's own sounds (a crack, a thud, a shimmer) instead of its own sound.
+	shield_perfect_sound_vanilla = false
+	#Luminate's light pulses: a soft ring of light leaves the edge of its core and travels slowly out to the edge of the third, widest orb, fading as it goes; the three orbs themselves stay steady (item 560). Off: no rings.
+	luminate_pulse = true
+	#How often a pulse ring leaves Luminate's light, in seconds (item 560).
+	#Range: 0.5 ~ 10.0
+	luminate_pulse_seconds = 3.3
+	#How long each of Luminate's pulse rings takes to travel out to the edge of its light, in seconds; longer than the time between rings, so two are usually on their way at once (item 560).
+	#Range: 0.5 ~ 30.0
+	luminate_pulse_travel_seconds = 5.8
+	#Luminate: light levels added to its light on your screen, over the level its spell level gives (11 to 15), up to 15 (0 = that level; 2 makes levels 1 and 2 brighter, and levels 3, 4 and 5 all 15).
+	#Range: 0 ~ 4
+	luminate_client_light_boost = 0
+	#Magic Sight: which beings in its range are outlined on your screen, in your Magic Sight colour: ALL (every mob and player), HOSTILE (monsters only) or OFF (none). Invisible beings in range are outlined whatever this says.
+	#Allowed Values: ALL, HOSTILE, OFF
+	magic_sight_outline = "ALL"
+	#Magic Sight also outlines your own tamed animals.
+	magic_sight_outline_own = false
+	#Magic Sight shows the Mana, Water and Shield bars of beings over their heads (when the server sends them).
+	magic_sight_bars = true
+	#Magic Sight: the size of the bars over beings (1 = 1.34 blocks wide; they stop shrinking on the screen past 12 blocks).
+	#Range: 0.5 ~ 3.0
+	magic_sight_bar_scale = 1.0
+	#Light Blast: seconds between the pulse rings of its charge's glow at the quickest cast (3.3, Luminate's own pace; -1 follows luminate_pulse_seconds). The rings travel at Luminate's pace (luminate_pulse_travel_seconds); luminate_pulse off turns these off too.
+	#Range: -1.0 ~ 10.0
+	light_blast_pulse_seconds = 3.3
+	#Light Blast: how many times faster the pulse of its charge's glow is at full charge, in how often a ring leaves and in how fast it travels, rising evenly with the charge (1.5: a ring every 2.2 seconds, travelling in 3.87; 1.0 keeps the pulse steady).
+	#Range: 1.0 ~ 3.0
+	light_blast_pulse_max_factor = 1.5
+	#Luminate: how much bigger its three glows are with each spell level, each level this share larger than the one below, ending at their full size at level 5 (0.10 = 10% a level: level 1 is 68% of level 5's size; 0 = the same size at every level).
+	#Range: 0.0 ~ 1.0
+	luminate_glow_growth_per_level = 0.1
+	#Arrows from a Shock bow (and Shock boomerangs) carry lightning along the shaft and leave a fading lightning trail with a burst where they hit (item 392; off: the older few small arcs).
+	shock_arrow_trail = true
+	#Arrows from a Void bow (and Void boomerangs) carry a small void orb on the tip and leave a trail of dark smoke, motes and rifts with a collapse where they hit (item 393; off: the older few motes).
+	void_arrow_trail = true
+	#A being held by Grab leans gently toward the way it is carried (item 432). Off: held beings stay upright.
+	grab_lean = true
+	#While you are choked, the edges of your screen are tinted softly in the caster's Choke colour (item 430). It is hidden as well whenever the game's own vignette is off (Fast graphics, or the Vignette video setting where a mod adds one).
+	choke_vignette = true
+	#How strong the Choke vignette is at the very corners of the screen (item 430): 0.3 = 30 percent the colour. It fades to nothing a quarter of the way out from the middle of the screen.
+	#Range: 0.0 ~ 1.0
+	choke_vignette_strength = 0.3
+	#Blink: a vignette in the caster's Blink colour fades in round the edges of your screen as you Blink in and out again as you come out, on your own Blinks and on those you are taken along on (items 620 and 621). It is hidden as well whenever the game's own vignette is off.
+	blink_vignette = true
+	#How strong the Blink vignette is at the very edges of the screen (item 620): 0.4 = 40 percent the colour, fading to nothing a third of the way in.
+	#Range: 0.0 ~ 1.0
+	blink_vignette_strength = 0.4
+	#Tornado: inside your own funnel a soft vignette of its wind tints the edges of your screen all round, with faint streaks of wind racing up through it (item 746). It is hidden as well whenever the game's own vignette is off.
+	tornado_vignette = true
+	#How strong the Tornado vignette is at the very corners of the screen: 0.3 = 30 percent the colour, fading to nothing a quarter of the way out from the middle.
+	#Range: 0.0 ~ 1.0
+	tornado_vignette_strength = 0.3
+	#Forcefield: inside your own field its colour tints the edges of your screen softly all round, more as the field draws close (item 746). It is hidden as well whenever the game's own vignette is off.
+	forcefield_vignette = true
+	#How strong the Forcefield vignette is at the very corners of the screen with the field close round you: 0.3 = 30 percent the colour.
+	#Range: 0.0 ~ 1.0
+	forcefield_vignette_strength = 0.3
+	#Perfect Block: the quick pulse of your Shield's colour round the edges of your screen as you block perfectly (item 658; item 746: the shared vignette). It is hidden as well whenever the game's own vignette is off.
+	perfect_block_vignette = true
+	#How strong the Perfect Block pulse is: 1 = as designed, 0 = none.
+	#Range: 0.0 ~ 2.0
+	perfect_block_vignette_strength = 1.0
+	#Blink: how strongly your own view shakes through a Blink (one unbroken shake from letting go to just after landing, item 686), and how strongly it shakes when someone Blinks in or out near you (item 656): 1 = as designed, 0 = none. The screen_shake setting turns every shake off.
+	#Range: 0.0 ~ 3.0
+	blink_screen_shake = 1.0
+	#Blink: how strongly the view is pulled into the point as you Blink in and snaps back as you come out (item 656; 0 = none). It is off as well with the game's FOV Effects at 0.
+	#Range: 0.0 ~ 1.0
+	blink_tunnel = 0.36
+	#Grab: dim ghost copies of whatever is held glide into it for as long as it is held (item 431). They are off with Fast graphics as well.
+	grab_ghosts = true
+	#Effects that bend the view like hot air, such as the shimmer round whatever Grab holds (item 431). They are off with Fast graphics as well.
+	distortion_effects = true
+	#How finely the view-bending effects are drawn: they all share one copy of the view each frame. HALF = that copy at half the screen's size (lighter; the bent air is a touch softer), FULL = at the screen's size, OFF = none of them. The quality preset sets it (Low: OFF). With the Pixel Spells pack on, HALF is drawn as FULL (its square cells stay sharp).
+	#Allowed Values: FULL, HALF, OFF
+	distortion_quality = "HALF"
+	#View-bending effects further than this many blocks from the camera are not drawn.
+	#Range: 8.0 ~ 128.0
+	distortion_range = 32.0
+	#How far another player's Tornado is heard, in blocks: its roar, spin and hits fade out by this distance (item 827). Your own is always heard.
+	#Range: 4 ~ 64
+	tornado_sound_range = 24
+
+#How Flight looks.
+[flight]
+	#How far the body leans toward a hovering drift, in degrees (flying with sprint lays it along the flight path).
+	#Range: 0.0 ~ 45.0
+	flight_hover_lean = 10.0
+	#Ticks the body takes to turn into the flying pose and back upright (7 = about a third of a second).
+	#Range: 1 ~ 40
+	flight_pose_ease_ticks = 7
+	#The flying body banks into turns.
+	flight_banking = true
+	#A light tilt of your own view as you drift sideways or bank, in degrees (0 turns it off; where you aim never changes).
+	#Range: 0.0 ~ 10.0
+	flight_view_tilt = 2.0
+
+#Stream Link (round 6, item 35): how a link feels for its casters.
+[stream_link]
+	#While you are in a Stream Link your view is pulled hard toward the orb: turning away is cut down and takes a long, firm sweep, and the view is drawn back to the orb whenever the mouse rests. You can always break away with a hard enough sweep. Off: no pull at all.
+	stream_link_camera_pull = true
+	#How strongly the view is pulled toward the orb: the share of the angle between your aim and the orb that it closes (0.6 = 60%). It also sets how fast the view is drawn back while the mouse rests.
+	#Range: 0.0 ~ 1.0
+	stream_link_camera_pull_strength = 0.6
+	#The most the pull ever moves your view away from where you aim, in degrees.
+	#Range: 0.0 ~ 60.0
+	stream_link_camera_pull_max_degrees = 25.0
+	#How much of your mouse movement that turns the view away from the orb is taken off while the pull is on (0.6 = 60%; turning toward the orb is never reduced).
+	#Range: 0.0 ~ 0.9
+	stream_link_camera_turn_away_cut = 0.6
+	#During a Stream Link, show the key or mouse button that pushes the orb under the crosshair, being tapped quickly. Off: no hint.
+	stream_link_tap_hint = true
+	#How large the tap hint is drawn (1.0 = its normal size; it follows the GUI scale).
+	#Range: 0.5 ~ 3.0
+	stream_link_hint_size = 1.0
+	#How many times a second the tap hint shows its key being pressed.
+	#Range: 1.0 ~ 20.0
+	stream_link_hint_rate = 8.0
+	#During a Stream Link, a glow at the edge of the screen and an arrow back to the orb warn you as your view nears the break-away angle (looking past it forfeits at once). Off: no warning on screen (the tick still plays).
+	stream_link_warning = true
+	#The tug of war bar is animated in each stream spell's own style, with a white animated orb on the line. Off: the plain two-tone bar of 0.5.3.
+	stream_link_bar_animated = true
+	#During a Stream Link, the Arcane Beam's side of the orb drips its colour like a liquid: drops swell, stretch, fall and splash on the ground below (up to 24 at once per orb, fewer at lower particle quality). Off: no drips.
+	stream_link_drips = true
+
+#Performance and the client light (0.5.3). The quality preset at the top sets most of these.
+[performance]
+	#Lower the detail one step (High, Medium, Low) while frames take over 25 ms, and raise it back a step after 10 seconds under 14 ms; never above the chosen preset. The change eases in.
+	auto_quality = false
+	#The most spell particles alive at once. When it is full new ones are skipped: your own spells first keep theirs, then the nearest casters (High 3000, Medium 1500, Low 600).
+	#Range: 100 ~ 20000
+	particle_budget = 3000
+	#Effects of casters within this many blocks are drawn in full (your own always are). High 24, Medium 16, Low 12.
+	#Range: 4 ~ 256
+	detail_full_distance = 24
+	#Up to this many blocks effects drop their filaments, sparks, rings and small flares; beyond it only the core and glow are drawn. High 48, Medium 32, Low 24.
+	#Range: 4 ~ 512
+	detail_reduced_distance = 48
+	#Beam detail: FULL (the braid and filaments), BRAID (the braid only) or CORE (the core and glow only).
+	#Allowed Values: FULL, BRAID, CORE
+	beam_detail = "FULL"
+	#The cape's physics: FULL, REDUCED (fewer points) or SIMPLE (a fixed sway).
+	#Allowed Values: FULL, REDUCED, SIMPLE
+	cape_physics = "FULL"
+	#Spells light the world round them on your screen (a moving glow, like a held torch with a dynamic-lights mod). Nothing is placed in the world. Luminate's light is this light too (1.0, item 769): with this off, Luminate lights nothing on your screen.
+	client_dynamic_light = true
+	#With a dynamic-lights mod installed (LambDynamicLights, Sodium Dynamic Lights, Ryoamic Lights and the like) the spells still light the world on your screen (1.0, item 767: such a mod lights held torches and burning mobs, not this mod's spells). Where both light a spot it gets the brighter of the two, never their sum. Off: this mod's spell light steps aside for that mod, as before 1.0, and the spells then give no light.
+	client_light_with_dynamic_mod = true
+	#That light takes the spell's colour (off: white light only).
+	client_light_colour = true
+	#How strongly the spell light tints what it reaches (0 to 1).
+	#Range: 0.0 ~ 1.0
+	client_light_colour_strength = 0.6
+	#The most spell lights that count at once, the nearest first (High 16, Medium 8, Low 4).
+	#Range: 0 ~ 64
+	client_light_max_sources = 16
+	#The most chunk sections redrawn a tick for the spell light, nearest first (High 16, Medium 8, Low 4).
+	#Range: 1 ~ 64
+	client_light_updates_per_tick = 16
+	#A spell light below this level (after its fade) is not drawn (item 274).
+	#Range: 1 ~ 15
+	client_light_min_level = 1
+	#Spell lights closer than this many blocks become one light, placed between them (item 274).
+	#Range: 0.0 ~ 8.0
+	client_light_merge_distance = 1.0
+	#Spell lights farther than this many blocks from the camera are not drawn (item 274).
+	#Range: 8 ~ 128
+	client_light_range = 48
+	#Ticks a spell light takes to come up (item 274).
+	#Range: 1 ~ 40
+	client_light_fade_in_ticks = 3
+	#Ticks a spell light takes to go out once its spell has stopped (item 274).
+	#Range: 1 ~ 40
+	client_light_fade_out_ticks = 5
+	#The spell light while a shader pack is in use (Iris or Oculus; without a pack nothing here applies). AUTO and FULL: exactly as without a pack (every spell light lights the blocks and beings round it as it moves, in its colour).
+	#GLOW_ONLY: only the coloured glow, nothing is added to block light (works with every pack, costs almost nothing). OFF: no spell light under a pack. Luminate's real light is never affected.
+	#Allowed Values: AUTO, FULL, GLOW_ONLY, OFF
+	client_light_shader_mode = "AUTO"
+	#Under a shader pack the spell light's colour is drawn as a glow the pack handles; its strength is multiplied by this (packs add their own bloom).
+	#Range: 0.0 ~ 1.0
+	client_light_colour_strength_shaders = 0.6
+	#Under a shader pack (AUTO): the most spell lights that count at once, the nearest first.
+	#Range: 0 ~ 64
+	client_light_max_sources_shaders = 8
+	#Under a shader pack (AUTO): spell lights farther than this many blocks from the camera are not drawn.
+	#Range: 8 ~ 128
+	client_light_range_shaders = 32
+	#Under a shader pack (AUTO): spell lights closer than this many blocks become one light.
+	#Range: 0.0 ~ 8.0
+	client_light_merge_distance_shaders = 2.0
+	#Under a shader pack (AUTO): the most chunk sections redrawn a tick for the spell light (each redraw costs far more under a pack).
+	#Range: 1 ~ 64
+	client_light_updates_per_tick_shaders = 4
+	#Under a shader pack (AUTO): a spell light redraws the chunks round it only once it has moved this many blocks.
+	#Range: 1 ~ 8
+	client_light_move_blocks_shaders = 2
+	#Under a shader pack (AUTO): a spell light redraws the chunks round it only once its level has changed by this much.
+	#Range: 1 ~ 8
+	client_light_level_step_shaders = 3
+	#Under a shader pack (AUTO): a spell light moving faster than this many blocks a second (a shot in flight, Dash) is drawn as its glow only and lights the beings round it; it lights the blocks again once it slows. 0: never.
+	#Range: 0.0 ~ 200.0
+	client_light_fast_speed_shaders = 10.0
+	#Under a shader pack (AUTO): a flash of light no longer than this many seconds (an explosion's burst, a strike, an instant cast) is drawn as its glow only. 0: never.
+	#Range: 0.0 ~ 5.0
+	client_light_flash_seconds_shaders = 0.5
+	#Under a shader pack: the most pools of coloured glow drawn at once, the nearest first (they are drawn in one batch).
+	#Range: 0 ~ 256
+	client_light_max_pools_shaders = 24
+
+#The Master Cloak's cape (round 7, item 231).
+[cloak]
+	#The cape, its side wraps and front drops move as cloth, driven by the wearer's movement (off: they hang with a simple fixed sway).
+	cloak_physics = true
+	#How finely the cape is simulated: AUTO (fewer points at low or medium particle quality, or with Fast graphics), LOW or HIGH.
+	#Allowed Values: AUTO, LOW, HIGH
+	cloak_quality = "AUTO"
+	#The most capes simulated as cloth at once, the nearest first; the others hang with the simple sway (item 259).
+	#Range: 0 ~ 64
+	cloth_max_simulated = 8
+	#While capes are simulated and the frame rate stays under cloth_step_down_fps, the cape's physics steps down one level (full grid, coarse grid, simple sway), and back up when the frame rate recovers (item 259).
+	cloth_auto_step_down = true
+	#The frame rate under which the cape's physics steps down (item 259).
+	#Range: 5 ~ 240
+	cloth_step_down_fps = 40
+	#Air spells cast near a wearer blow the Master cloak's cape and hood about (item 272).
+	cloth_wind_enabled = true
+	#How strongly Air spells blow the cloth (1 = as designed, 0 = not at all) (item 272).
+	#Range: 0.0 ~ 3.0
+	cloth_wind_strength = 0.8
+	#How thick the Master cloak's cloth is, in pixels (1/16 of a block): it is drawn that thick, with a darker edge at the hem, the sides and the opening, and it rests half of that off the body (0.5 = the thin cloth of before) (item 321).
+	#Range: 0.2 ~ 3.0
+	cape_thickness = 1.5
+	#How heavy the Master cloak's cloth is: a multiplier on its gravity and on the air's hold on it (higher: it hangs straighter, swings and settles more slowly and is moved less by the wind of Air spells; 1.0 = the light cloth of before) (item 321).
+	#Range: 0.5 ~ 3.0
+	cape_weight = 1.6
+	#How finely the robe's and the cloak's cloth is stepped (on its own thread): HIGH, NORMAL (120 steps a second, as designed) or LOW (80 steps a second, lighter: for slower computers).
+	#Allowed Values: HIGH, NORMAL, LOW
+	cloth_quality = "NORMAL"
+	#Other wearers' robes and cloaks are stepped fully within this many blocks, and more lightly (about half the work) beyond. The quality preset sets it (1.0, item 693: 16, was 32).
+	#Range: 4.0 ~ 128.0
+	cloth_full_distance = 16.0
+	#Beyond this many blocks a robe or cloak keeps its last shape (the hood and cape still move with the body), and a Battlemage Helmet's hood pushed back is its stiff shape. The quality preset sets it (1.0, item 693: 32, was 64).
+	#Range: 8.0 ~ 256.0
+	cloth_pause_distance = 32.0
+	#How lively the robe's, the cloak's and the Battlemage Helmet's cloth is: 1.0 as it was before 1.0, 0.8 a little calmer (it trails the wearer less, settles sooner and is never thrown far in one step), 0.5 stiff. The quality preset sets it (Low: 0.6).
+	#Range: 0.3 ~ 1.0
+	cloth_physics = 0.8
+	#How much the robe and the cloak lift and flap out behind a moving wearer, more the faster they go (0: they only hang and trail; 1: gently; 1.5: as designed). With the Low quality preset they lift but do not flap.
+	#Range: 0.0 ~ 3.0
+	cloth_flap_strength = 1.5
+	#How far the robe and the cloak keep off armour worn under them, in pixels (1/16 of a block): the cloth rests that far outside the armour's own shape (its plates and guards included), so nothing of it shows through.
+	#Range: 0.0 ~ 2.0
+	cloth_armor_gap = 0.5
+

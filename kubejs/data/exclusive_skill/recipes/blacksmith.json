@@ -1,0 +1,12 @@
+{
+  "type": "skilltree:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "apotheosis:gem_dust"
+    }
+  ],
+  "result": {
+    "item": "apotheosis:sigil_of_withdrawal",
+    "count": 4
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "irons_spellbooks:arcane_essence"
+    },
+    "title": {
+      "text": "Первая искра"
+    },
+    "subtitle": {
+      "text": ""
+    },
+    "description": [
+      "Соберите магическую эссенцию.",
+      "Это начало пути заклинателя."
+    ],
+    "groups": {
+      "Main": {
+        "position": [
+          120,
+          -60
+        ]
+      }
+    }
+  },
+  "settings": {},
+  "dependencies": [
+    "af_iron"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "irons_spellbooks:arcane_essence",
+      "amount": 8
+    }
+  },
+  "rewards": {
+    "r1": {
+      "type": "heracles:xp",
+      "xptype": "level",
+      "amount": 3
+    }
+  }
+}
