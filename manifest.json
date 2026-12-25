@@ -1,6 +1,6 @@
 {
-  "version": "0_2+drak",
-  "published": "2026-12-25T23:07:08.384Z",
+  "version": "0_2+drakk",
+  "published": "2026-12-25T23:14:38.568Z",
   "files": [
     {
       "path": "mods/AltOriginGui-forge-1.20.1-1.1.2.jar",
@@ -385,6 +385,12 @@
       "sha256": "fadfb7117487ab2f9ab74cb3fd3aa6b67eb49d5c965a614bbe9fdd54394eacfb",
       "size": 1747404,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/fadfb7117487ab2f9ab74cb3fd3aa6b67eb49d5c965a614bbe9fdd54394eacfb.bin"
+    },
+    {
+      "path": "mods/diegesis-forge-1.20.1-1.0.0-beta.30.jar",
+      "sha256": "1070ecdb26d924f031bef82b4969fe1ece1713e3d424bf9f64ac17599bcd2765",
+      "size": 2228512,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/1070ecdb26d924f031bef82b4969fe1ece1713e3d424bf9f64ac17599bcd2765.bin"
     },
     {
       "path": "mods/drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar",
