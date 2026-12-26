@@ -1,7 +1,2125 @@
 {
-  "version": "0_2+drakk",
-  "published": "2026-12-25T23:14:38.568Z",
+  "version": "0_2_1",
+  "published": "2026-12-26T16:49:52.414Z",
   "files": [
+    {
+      "path": "config/Mekanism/client.toml",
+      "sha256": "76132360abda99a40eccbead1433ccb688f5cca9b39cae1f568eb823947b576c",
+      "size": 4293,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/client.toml"
+    },
+    {
+      "path": "config/Mekanism/common.toml",
+      "sha256": "dab6dbae43bb67fd6a10438c0cbf997c70560c6af3493b60330ac9248587905d",
+      "size": 693,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/common.toml"
+    },
+    {
+      "path": "config/Mekanism/gear.toml",
+      "sha256": "04a7c6e344d9f60ee95a5ddc4dfeccf7aab98df7120eb7a29d7f7dbb69ca4d08",
+      "size": 12489,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/gear.toml"
+    },
+    {
+      "path": "config/Mekanism/general.toml",
+      "sha256": "ed3012efc424ba4ea7555eb9c65eee84cbb7d07d0a74f2f7fef5b3cc2c51f694",
+      "size": 11273,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/general.toml"
+    },
+    {
+      "path": "config/Mekanism/generator-storage.toml",
+      "sha256": "db6aa0b38e4dadfe9fae3970599c415d96058e1a47363180d63c647ccd20d084",
+      "size": 403,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/generator-storage.toml"
+    },
+    {
+      "path": "config/Mekanism/generators-gear.toml",
+      "sha256": "b3c50755f421aff5ba6b23a9b1aa8dddf9be0d200b363635134db3ee68e11338",
+      "size": 781,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/generators-gear.toml"
+    },
+    {
+      "path": "config/Mekanism/generators.toml",
+      "sha256": "c861d7b1b9438b6950d503a80e9e16cf64b010bf2688d2c3e003410590682560",
+      "size": 7193,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/generators.toml"
+    },
+    {
+      "path": "config/Mekanism/machine-storage.toml",
+      "sha256": "ade378e93c7dd046ee9317c424a3675784034ef23602b9d25a57c8a048face5f",
+      "size": 2424,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/machine-storage.toml"
+    },
+    {
+      "path": "config/Mekanism/machine-usage.toml",
+      "sha256": "9b8b7a7532f4f5bfaa17613677a904a48b1503db660e22084949192b1945eb86",
+      "size": 2614,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/machine-usage.toml"
+    },
+    {
+      "path": "config/Mekanism/tiers.toml",
+      "sha256": "c9bac7a9ff512efaf495ce5d89299a5c6533cecae11d3c87c9bc2a28595db77e",
+      "size": 9279,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/tiers.toml"
+    },
+    {
+      "path": "config/Mekanism/world.toml",
+      "sha256": "544ac46d6c31a23a028f6b871ff187fdf13aae57050c5d8b7dac3be5e10353b3",
+      "size": 18322,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/Mekanism/world.toml"
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "sha256": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
+      "size": 135,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/MouseTweaks.cfg"
+    },
+    {
+      "path": "config/ProjectE/client.toml",
+      "sha256": "0e7b7ddeeff306241ab7ab571dbda9195cc2a72d7c572d3ae94fc46de26e86cb",
+      "size": 750,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ProjectE/client.toml"
+    },
+    {
+      "path": "config/ProjectE/common.toml",
+      "sha256": "9a6809e22c99e87e4e1ac12a6e52b9de304cd6f372eb2c67658b94ab54b4a3c1",
+      "size": 664,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ProjectE/common.toml"
+    },
+    {
+      "path": "config/ProjectE/custom_emc.json",
+      "sha256": "69104c32f9b059b58e9aff905020bb3f542f7da0ee2ad310b1d9559bc2a318da",
+      "size": 80,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ProjectE/custom_emc.json"
+    },
+    {
+      "path": "config/ProjectE/mapping.toml",
+      "sha256": "845ff2b91997ab506b6db758bc0639c9c8bb4b34debb749acb65f49e38127483",
+      "size": 4547,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ProjectE/mapping.toml"
+    },
+    {
+      "path": "config/ProjectE/processing.toml",
+      "sha256": "34dffbc936d4882d4a8313035c9fb0adae43f13a0a805aa136a8cea41c80e253",
+      "size": 1510,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ProjectE/processing.toml"
+    },
+    {
+      "path": "config/ProjectE/server.toml",
+      "sha256": "cb74991700121947f57e0391466f2df70369a94705c412a2c97bcfbc961f4fe0",
+      "size": 4754,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ProjectE/server.toml"
+    },
+    {
+      "path": "config/TerramityCommonConfig.toml",
+      "sha256": "7eceb2e65ee2c4811b3b9a54a46cdf96c907d2d16c74666664172c5ed6d3d618",
+      "size": 937,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/TerramityCommonConfig.toml"
+    },
+    {
+      "path": "config/ae2/client.json",
+      "sha256": "963acbfdc0b2bdcdadcc84dfc83c3e9cbb239ac37e00633e589e2195ea516c96",
+      "size": 3058,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ae2/client.json"
+    },
+    {
+      "path": "config/ae2/common.json",
+      "sha256": "f390a5328244fa4f300041b581369bd17fbb6194824574a7cae47523ed01b046",
+      "size": 5277,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ae2/common.json"
+    },
+    {
+      "path": "config/alexscaves-client.toml",
+      "sha256": "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758",
+      "size": 1900,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves-client.toml"
+    },
+    {
+      "path": "config/alexscaves-general.toml",
+      "sha256": "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed",
+      "size": 6084,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves-general.toml"
+    },
+    {
+      "path": "config/alexscaves_biome_generation/abyssal_chasm.json",
+      "sha256": "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9",
+      "size": 272,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves_biome_generation/abyssal_chasm.json"
+    },
+    {
+      "path": "config/alexscaves_biome_generation/candy_cavity.json",
+      "sha256": "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364",
+      "size": 227,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves_biome_generation/candy_cavity.json"
+    },
+    {
+      "path": "config/alexscaves_biome_generation/forlorn_hollows.json",
+      "sha256": "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7",
+      "size": 226,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves_biome_generation/forlorn_hollows.json"
+    },
+    {
+      "path": "config/alexscaves_biome_generation/magnetic_caves.json",
+      "sha256": "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779",
+      "size": 226,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves_biome_generation/magnetic_caves.json"
+    },
+    {
+      "path": "config/alexscaves_biome_generation/primordial_caves.json",
+      "sha256": "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d",
+      "size": 227,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves_biome_generation/primordial_caves.json"
+    },
+    {
+      "path": "config/alexscaves_biome_generation/toxic_caves.json",
+      "sha256": "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43",
+      "size": 226,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/alexscaves_biome_generation/toxic_caves.json"
+    },
+    {
+      "path": "config/amuletmod-common.toml",
+      "sha256": "9d7c889d0daea98d20876efd588166f11857f68c10a48407a1f7af884f1d1f60",
+      "size": 5564,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/amuletmod-common.toml"
+    },
+    {
+      "path": "config/apoli-client.toml",
+      "sha256": "9a260476f00ad4828eebaebe5eb85e556a3f248f0b811c32ff076c625db890bd",
+      "size": 147,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apoli-client.toml"
+    },
+    {
+      "path": "config/apoli-common.toml",
+      "sha256": "b15934d497ae5837e88013c5ec03754904eea2d010a7e557734dd9f049510538",
+      "size": 92,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apoli-common.toml"
+    },
+    {
+      "path": "config/apotheosis/adventure.cfg",
+      "sha256": "279e747ad9cb09255f3178d44661dc44f9f38e77a6c5ca7252adcbee923c1a8d",
+      "size": 6653,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/adventure.cfg"
+    },
+    {
+      "path": "config/apotheosis/apotheosis.cfg",
+      "sha256": "9665f22f77597b42cf5adc02e351253525fd76dd45b885f258dafbb038a24e26",
+      "size": 1060,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/apotheosis.cfg"
+    },
+    {
+      "path": "config/apotheosis/ench.cfg",
+      "sha256": "6fbf05e2719f095908f8196a694f6a8f36bc39c7d5e71644b0ea55e025c8b80f",
+      "size": 480,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/ench.cfg"
+    },
+    {
+      "path": "config/apotheosis/enchantments.cfg",
+      "sha256": "55068ea63805ae8f9d4936d6ae993c68c69d6b8dce5f92cc393a97ce18a9cbfb",
+      "size": 200429,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/enchantments.cfg"
+    },
+    {
+      "path": "config/apotheosis/garden.cfg",
+      "sha256": "8dea2945143e4e9e5bb0c6460296ad42a45ad95518d75a9ae36e2645c1f1e2be",
+      "size": 730,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/garden.cfg"
+    },
+    {
+      "path": "config/apotheosis/names.cfg",
+      "sha256": "b8c10590b4894c9b022727b169078f42d22a069d1767495239609012bb7521bd",
+      "size": 107343,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/names.cfg"
+    },
+    {
+      "path": "config/apotheosis/potion.cfg",
+      "sha256": "eb5ccfa9af9f8723d9012193f4fd623373038dc323b30262f6d9ab3e2286853c",
+      "size": 840,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/potion.cfg"
+    },
+    {
+      "path": "config/apotheosis/spawner.cfg",
+      "sha256": "34b0d9e7634790b237c4bde3119028da00081b1090c5fcc0570d12936e0f0d8e",
+      "size": 1039,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/spawner.cfg"
+    },
+    {
+      "path": "config/apotheosis/village.cfg",
+      "sha256": "e107b59d9f2fc528d7f0f705fc96db903ca897af2151e91a1eb5e8ab2c338996",
+      "size": 817,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apotheosis/village.cfg"
+    },
+    {
+      "path": "config/apugli-client.toml",
+      "sha256": "b6ea4713491e3ffb2b2b641c2d0676cddb6349069cac6d98070d5d9d7faaf6ed",
+      "size": 90,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/apugli-client.toml"
+    },
+    {
+      "path": "config/artifacts/client.json5",
+      "sha256": "dfae4a12bf924a5e12380032ff257ec535c6b003fef539a3893adb05c0a69c56",
+      "size": 551,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/artifacts/client.json5"
+    },
+    {
+      "path": "config/artifacts/common.json5",
+      "sha256": "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1",
+      "size": 1584,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/artifacts/common.json5"
+    },
+    {
+      "path": "config/attributefix.json",
+      "sha256": "7f3bf31de9800324d5a564c70faba8d70f768e2bbf0ed0af2d60083e3caa443c",
+      "size": 36050,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/attributefix.json"
+    },
+    {
+      "path": "config/attributeslib.cfg",
+      "sha256": "fe85b449a9f8e1b5b74799822840aedfb5e2b8e269cbb1503f6d4c12a7a47fe7",
+      "size": 2686,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/attributeslib.cfg"
+    },
+    {
+      "path": "config/azurelib.json",
+      "sha256": "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109",
+      "size": 509,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/azurelib.json"
+    },
+    {
+      "path": "config/bakery.toml",
+      "sha256": "6a6ccd51b77c9fad53449f783d1f12d2c46f424bdd6bfba0c8f98d5211dd6237",
+      "size": 5617,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/bakery.toml"
+    },
+    {
+      "path": "config/biomeswevegone/mob_spawn.json",
+      "sha256": "b84dc298e495d19eb4b4c19482fac644aee55414b7e6e4bb1ea238de989e7970",
+      "size": 62,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/biomeswevegone/mob_spawn.json"
+    },
+    {
+      "path": "config/biomeswevegone/trades.json",
+      "sha256": "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710",
+      "size": 639,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/biomeswevegone/trades.json"
+    },
+    {
+      "path": "config/biomeswevegone/world_generation.json",
+      "sha256": "5ab08dae537d43aef3f217e3a7a17608d39f1be082960fe4abd545d0697a72dc",
+      "size": 4159,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/biomeswevegone/world_generation.json"
+    },
+    {
+      "path": "config/blacksun.json",
+      "sha256": "b431e6f875fd8544776763a28e544707eae3b1d1de4fb94ae0b0dc55d150ac14",
+      "size": 729,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/blacksun.json"
+    },
+    {
+      "path": "config/bookofdragons-client.toml",
+      "sha256": "4b612cfdf4cb39433b0b303b0ddd83e2750ed99f82badc8536e40646b27ede2a",
+      "size": 5676,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/bookofdragons-client.toml"
+    },
+    {
+      "path": "config/bookofdragons-common.toml",
+      "sha256": "b00f6c4e2275cb09257dee33a868bdb506630e805dbdaef733b6db0b50f2fa7a",
+      "size": 2214,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/bookofdragons-common.toml"
+    },
+    {
+      "path": "config/bookofdragons/book_lessons.json",
+      "sha256": "2b28972b57194dea230fe5febd5fd998b1212958af9c123f9c3202d19674ede7",
+      "size": 19,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/bookofdragons/book_lessons.json"
+    },
+    {
+      "path": "config/brandon3055/BrandonsCore.cfg",
+      "sha256": "3a2fd5ed0f34f3561a54ba8a4ff350ec52196dafccc97e1f41defd7e2e84181c",
+      "size": 754,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/brandon3055/BrandonsCore.cfg"
+    },
+    {
+      "path": "config/brandon3055/DraconicEvolution.cfg",
+      "sha256": "0ffbcd84d6d44f9ceaac57b5baf0b1b824eaece69a238e796ccfc217e28d5661",
+      "size": 17047,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/brandon3055/DraconicEvolution.cfg"
+    },
+    {
+      "path": "config/brandon3055/ModuleStats.cfg",
+      "sha256": "997361ff0a555be5488f313e2038fd45a456b137a36105494fd86221d08dde87",
+      "size": 9472,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/brandon3055/ModuleStats.cfg"
+    },
+    {
+      "path": "config/brandon3055/contributors.json",
+      "sha256": "8f8164dbd3d1e99bed0ee479c930c519ddda6298144346901e08e7f0acf5226a",
+      "size": 5897,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/brandon3055/contributors.json"
+    },
+    {
+      "path": "config/brandon3055/contributors.json.etag",
+      "sha256": "605589c3e2727421d12b93d3695c30dfa71532c15ac4be65d731094314892485",
+      "size": 13,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/brandon3055/contributors.json.etag"
+    },
+    {
+      "path": "config/brandon3055/hud_settings.json",
+      "sha256": "12f7829b4f2a7073226189b5d090797ec5c1a6a35ce5767fd22e4afe62cbc646",
+      "size": 349,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/brandon3055/hud_settings.json"
+    },
+    {
+      "path": "config/calio-common.toml",
+      "sha256": "2bd48dad7f48c14b11d2a092bcad062c22d802a0b4ed954907a673b93f3f3295",
+      "size": 176,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/calio-common.toml"
+    },
+    {
+      "path": "config/carryon-client.toml",
+      "sha256": "eb247bd22d2ae144c4cb1a2f24862e6aeb1467167d36112258ad36b6da0597db",
+      "size": 590,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/carryon-client.toml"
+    },
+    {
+      "path": "config/carryon-common.toml",
+      "sha256": "9c31f7f00ebe4025a6a11ee6257fe672b57866f7ec6206f97656b6cdf095b0b1",
+      "size": 7153,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/carryon-common.toml"
+    },
+    {
+      "path": "config/cataclysm-client.toml",
+      "sha256": "5e86c85e31fac2d0427f506c5569dac3dc2d5e1f1c4a51d249f373feac89e642",
+      "size": 527,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/cataclysm-client.toml"
+    },
+    {
+      "path": "config/cataclysm-common.toml",
+      "sha256": "c3ebf48dd2618e305ba76a2641f084560c317646e36a49892ef31868ab64bae2",
+      "size": 26343,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/cataclysm-common.toml"
+    },
+    {
+      "path": "config/ccl.cfg",
+      "sha256": "7ea96c71ef15522cdcaec7bafdc73fc7cfaa2d6398342d8f447b94906f14e97d",
+      "size": 446,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ccl.cfg"
+    },
+    {
+      "path": "config/chunky/config.json",
+      "sha256": "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8",
+      "size": 146,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/chunky/config.json"
+    },
+    {
+      "path": "config/citadel-common.toml",
+      "sha256": "3fcd8013137a86c00953d4be1e56945b84b87594be722bbf3b3be8d752e2577f",
+      "size": 648,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/citadel-common.toml"
+    },
+    {
+      "path": "config/corgilib/announcement_config.json5",
+      "sha256": "37f3bbf0adb04001cfb813938d4ace3c4d8f62021dbffecc562f2c1ebcfae56c",
+      "size": 362,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/corgilib/announcement_config.json5"
+    },
+    {
+      "path": "config/cosmeticarmorreworked-client.toml",
+      "sha256": "1f09257bc11babe19b5e78bce02ed7dcade4efab2a9353008bacb96ddd6bd75f",
+      "size": 1230,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/cosmeticarmorreworked-client.toml"
+    },
+    {
+      "path": "config/cosmeticarmorreworked-common.toml",
+      "sha256": "ad632cac4e88a5138ae60ff7304bb3586eb93e9d3b34f241e5d532c1e5d19e7e",
+      "size": 379,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/cosmeticarmorreworked-common.toml"
+    },
+    {
+      "path": "config/create-client.toml",
+      "sha256": "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c",
+      "size": 4397,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/create-client.toml"
+    },
+    {
+      "path": "config/create-common.toml",
+      "sha256": "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296",
+      "size": 157,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/create-common.toml"
+    },
+    {
+      "path": "config/curios-client.toml",
+      "sha256": "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc",
+      "size": 706,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/curios-client.toml"
+    },
+    {
+      "path": "config/curios-common.toml",
+      "sha256": "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea",
+      "size": 161,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/curios-common.toml"
+    },
+    {
+      "path": "config/defaultoptions-common.toml",
+      "sha256": "2942c16643e34876c5131e888df2e2c8efa845d98d3bf6c283098be2c3e95f1e",
+      "size": 473,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/defaultoptions-common.toml"
+    },
+    {
+      "path": "config/defaultoptions/keybindings.txt",
+      "sha256": "7882a834dc1b3baf5eaafe9ecb3bc7d9796fbfd479ee82ec712f400a74e79089",
+      "size": 18428,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/defaultoptions/keybindings.txt"
+    },
+    {
+      "path": "config/drippyloadingscreen/options.txt",
+      "sha256": "146b5cd8fd0ecb3ceb58921ef23186e6f73d422411d68c418ed2e2a184f64f59",
+      "size": 4627,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/drippyloadingscreen/options.txt"
+    },
+    {
+      "path": "config/dummmmmmy-client.toml",
+      "sha256": "3b38ddd8b96925f17f67c6feacd9d30547874aa2408515e58f8d777a3b52c7c4",
+      "size": 1611,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/dummmmmmy-client.toml"
+    },
+    {
+      "path": "config/dummmmmmy-common.toml",
+      "sha256": "951f25df08b8ba7c1f353d225f503ee103fff7df85eb8570dd68e877b217587a",
+      "size": 1277,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/dummmmmmy-common.toml"
+    },
+    {
+      "path": "config/eidolon-client.toml",
+      "sha256": "802d1db17dc65a2d9ce09d3177fcb9c74e2766b9304926f3e9072158e530c411",
+      "size": 395,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon-client.toml"
+    },
+    {
+      "path": "config/eidolon-common.toml",
+      "sha256": "7e4d540aa1bb14e9ffb52a30e598669f925f572e016de585d20cecbb88ffb9c3",
+      "size": 941,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon-common.toml"
+    },
+    {
+      "path": "config/eidolon/basic_incense.toml",
+      "sha256": "7f86f423d48bd4645cbb4e098ea549bf5c7c27d7b62f6e41a92525fbbdf9b704",
+      "size": 412,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/basic_incense.toml"
+    },
+    {
+      "path": "config/eidolon/create_water.toml",
+      "sha256": "b43f8ba7d5aad6d7a894b1ca8cf6f672a6e9e1484d7764b565b60d028dcbe720",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/create_water.toml"
+    },
+    {
+      "path": "config/eidolon/cure_zombie.toml",
+      "sha256": "32e6ec422a19dcca1730ae6f04709941998c87f9ccaa2f79dd28e7c83979d395",
+      "size": 413,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/cure_zombie.toml"
+    },
+    {
+      "path": "config/eidolon/dark_animal_sacrifice.toml",
+      "sha256": "89c02349e6798f9fc540cedc91410cd2d06b8593bd6e611583b8c05c3f47651f",
+      "size": 411,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/dark_animal_sacrifice.toml"
+    },
+    {
+      "path": "config/eidolon/dark_prayer.toml",
+      "sha256": "7f86f423d48bd4645cbb4e098ea549bf5c7c27d7b62f6e41a92525fbbdf9b704",
+      "size": 412,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/dark_prayer.toml"
+    },
+    {
+      "path": "config/eidolon/dark_touch.toml",
+      "sha256": "50902d7f3354eaef9f2cc4256c2b82f9c26856b5357bcd565fb447d96bfc330d",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/dark_touch.toml"
+    },
+    {
+      "path": "config/eidolon/dark_villager_sacrifice.toml",
+      "sha256": "04d46e8183736e0f6170f9465a83ffd5d5e8ff1341b64dc70b2841c3595b54c7",
+      "size": 411,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/dark_villager_sacrifice.toml"
+    },
+    {
+      "path": "config/eidolon/darklight_chant.toml",
+      "sha256": "3ed66707f2caf3d957efcad16f6975c468a2dd8bf89ee599b58e11fc5561745d",
+      "size": 129,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/darklight_chant.toml"
+    },
+    {
+      "path": "config/eidolon/enthrall_spell.toml",
+      "sha256": "644fcd815e84f04f5e9116aa2b6b8656842e0940105d25dd649e5ef762b025f7",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/enthrall_spell.toml"
+    },
+    {
+      "path": "config/eidolon/fire_chant.toml",
+      "sha256": "08c429276462350db2928225504540799109792262a7c38d6553e3243dd47b93",
+      "size": 129,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/fire_chant.toml"
+    },
+    {
+      "path": "config/eidolon/frost_touch.toml",
+      "sha256": "50902d7f3354eaef9f2cc4256c2b82f9c26856b5357bcd565fb447d96bfc330d",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/frost_touch.toml"
+    },
+    {
+      "path": "config/eidolon/holy_touch.toml",
+      "sha256": "50902d7f3354eaef9f2cc4256c2b82f9c26856b5357bcd565fb447d96bfc330d",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/holy_touch.toml"
+    },
+    {
+      "path": "config/eidolon/lay_on_hands.toml",
+      "sha256": "940677ccd9300593d1930a91be8457202f1e2dbe6b4418e1959173bb8aae9fe1",
+      "size": 346,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/lay_on_hands.toml"
+    },
+    {
+      "path": "config/eidolon/light_chant.toml",
+      "sha256": "3ed66707f2caf3d957efcad16f6975c468a2dd8bf89ee599b58e11fc5561745d",
+      "size": 129,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/light_chant.toml"
+    },
+    {
+      "path": "config/eidolon/light_prayer.toml",
+      "sha256": "7f86f423d48bd4645cbb4e098ea549bf5c7c27d7b62f6e41a92525fbbdf9b704",
+      "size": 412,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/light_prayer.toml"
+    },
+    {
+      "path": "config/eidolon/reinforce_armor.toml",
+      "sha256": "644fcd815e84f04f5e9116aa2b6b8656842e0940105d25dd649e5ef762b025f7",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/reinforce_armor.toml"
+    },
+    {
+      "path": "config/eidolon/smite_chant.toml",
+      "sha256": "12b7149e26f77a02a6d30e7c227c9582c4733603c2c6a3ebf587c308e93c9064",
+      "size": 216,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/smite_chant.toml"
+    },
+    {
+      "path": "config/eidolon/sunder_armor.toml",
+      "sha256": "644fcd815e84f04f5e9116aa2b6b8656842e0940105d25dd649e5ef762b025f7",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/sunder_armor.toml"
+    },
+    {
+      "path": "config/eidolon/undead_lure.toml",
+      "sha256": "644fcd815e84f04f5e9116aa2b6b8656842e0940105d25dd649e5ef762b025f7",
+      "size": 130,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/undead_lure.toml"
+    },
+    {
+      "path": "config/eidolon/zombify_villager.toml",
+      "sha256": "32e6ec422a19dcca1730ae6f04709941998c87f9ccaa2f79dd28e7c83979d395",
+      "size": 413,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/eidolon/zombify_villager.toml"
+    },
+    {
+      "path": "config/embeddium-fingerprint.json",
+      "sha256": "0d0ea96def91cc7320800375dde15b715f0dfaed0f2f83b5a34b5b4a4201f6c3",
+      "size": 427,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/embeddium-fingerprint.json"
+    },
+    {
+      "path": "config/embeddium-mixins.properties",
+      "sha256": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619",
+      "size": 269,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/embeddium-mixins.properties"
+    },
+    {
+      "path": "config/embeddium-options.json",
+      "sha256": "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d",
+      "size": 852,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/embeddium-options.json"
+    },
+    {
+      "path": "config/endinglib/advanced/endinglib-client.toml",
+      "sha256": "b39492020c374f1c3199c5c8f76208e546edf0b5dd78829e592ad4baacd385cd",
+      "size": 133,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/endinglib/advanced/endinglib-client.toml"
+    },
+    {
+      "path": "config/endinglib/advanced/endinglib-common.toml",
+      "sha256": "880fbda163c353014f33f4ad4e8087a1e32572d9304e5310faeedb29b642b3d5",
+      "size": 173,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/endinglib/advanced/endinglib-common.toml"
+    },
+    {
+      "path": "config/endinglib/endinglib-command.toml",
+      "sha256": "2f30c9c8b65f0949c8a4b08894a28116be981fe0900b6df93e477c68d33f9acc",
+      "size": 2873,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/endinglib/endinglib-command.toml"
+    },
+    {
+      "path": "config/endinglib/endinglib-common.toml",
+      "sha256": "984a49428dce0fe75c8a1c872e45527ce923c2961d3367969b0bd6515866b107",
+      "size": 146,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/endinglib/endinglib-common.toml"
+    },
+    {
+      "path": "config/endsoul.toml",
+      "sha256": "3e024257ad68a86df432cfccba4f0b64eba8d1047a2e8b5c0167f37bb8c486d7",
+      "size": 26674,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/endsoul.toml"
+    },
+    {
+      "path": "config/entityculling.json",
+      "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe",
+      "size": 2248,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/entityculling.json"
+    },
+    {
+      "path": "config/etched-client.toml",
+      "sha256": "f2ba2f9022471e4b945cf7ed31a3392dd2c62bbee46f4776c47dcc5a812a5915",
+      "size": 207,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/etched-client.toml"
+    },
+    {
+      "path": "config/everydayxp/bossbattlemode/bossbattlemode-common.toml",
+      "sha256": "cf0ce992fbae90015987a544ce597de8a82d81210a76b8925f8d7e59378bab52",
+      "size": 794,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/everydayxp/bossbattlemode/bossbattlemode-common.toml"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/bg.jpg",
+      "sha256": "91a736036e375261a6da51f6c00423417ff7e89b23db01b753228c9d655341bf",
+      "size": 317149,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/91a736036e375261a6da51f6c00423417ff7e89b23db01b753228c9d655341bf.bin"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/btn_half.png",
+      "sha256": "ea7b97e13f0e5d66b54f4adc50b63d44ce37d86a33da0a25e1509edc35ce0cfa",
+      "size": 16738,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/ea7b97e13f0e5d66b54f4adc50b63d44ce37d86a33da0a25e1509edc35ce0cfa.bin"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/btn_half_hover.png",
+      "sha256": "5ee6cad3897f7d173e6a18681492c3f838f414f5d69d1c76b2961074e2fe0f4d",
+      "size": 22810,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/5ee6cad3897f7d173e6a18681492c3f838f414f5d69d1c76b2961074e2fe0f4d.bin"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/btn_wide.png",
+      "sha256": "d3b65684213b9f5dfdc9737ef9b4121b8be636c8824e3e0366f68961dcbc9395",
+      "size": 32602,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/d3b65684213b9f5dfdc9737ef9b4121b8be636c8824e3e0366f68961dcbc9395.bin"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/btn_wide_hover.png",
+      "sha256": "04a8abfedca474ae93d44f147d828661261b926388b8df5976726855809cb6f0",
+      "size": 45950,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/04a8abfedca474ae93d44f147d828661261b926388b8df5976726855809cb6f0.bin"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/loading.jpg",
+      "sha256": "c3e69d4dd8863e7a4bb53983a1911c5941c555e01ea97f7213002c4b07494bfc",
+      "size": 225346,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/c3e69d4dd8863e7a4bb53983a1911c5941c555e01ea97f7213002c4b07494bfc.bin"
+    },
+    {
+      "path": "config/fancymenu/assets/arcane/logo.png",
+      "sha256": "4eb7bfba311e6bce65b3ddcc1f4f92739fb42838dfd921f567440469c35142be",
+      "size": 282699,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/4eb7bfba311e6bce65b3ddcc1f4f92739fb42838dfd921f567440469c35142be.bin"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880",
+      "size": 51,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/custom_gui_screens.txt"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "sha256": "ae1922ff3e34481bfeb856e8b0be55c51168ba9a7bb404f38aca4ee8d6f5bbce",
+      "size": 148,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/customizablemenus.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/arcane_loading.txt",
+      "sha256": "10b3ff9684720a2073e8ccf98672b47170004e60c9f1e7241717aecf3540cf7a",
+      "size": 841,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/customization/arcane_loading.txt"
+    },
+    {
+      "path": "config/fancymenu/customization/arcane_title.txt",
+      "sha256": "3ec202f4cfa366126aec64b01ffb1963c515c3c8b5c1f6a785f0d4ce0b207ab6",
+      "size": 4539,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/customization/arcane_title.txt"
+    },
+    {
+      "path": "config/fancymenu/legacy_checklist.txt",
+      "sha256": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0",
+      "size": 42,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/legacy_checklist.txt"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "sha256": "9198390f240ee3f61ae0db2543e7cac9f5d8f5b79bb7904938c9c48b778a1b52",
+      "size": 4721,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/options.txt"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+      "sha256": "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452",
+      "size": 9349,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/cherry_blossom.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+      "sha256": "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50",
+      "size": 9347,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/cozy_campfire.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark.json",
+      "sha256": "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3",
+      "size": 9329,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/dark.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+      "sha256": "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26",
+      "size": 9359,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/dark_high_contrast.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light.json",
+      "sha256": "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153",
+      "size": 9331,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/light.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+      "sha256": "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a",
+      "size": 9361,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/light_high_contrast.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+      "sha256": "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311",
+      "size": 9345,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/pumpkin_soup.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/purple_void.json",
+      "sha256": "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0",
+      "size": 9343,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/purple_void.json"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/spooky_season.json",
+      "sha256": "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd",
+      "size": 9347,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/ui_themes/spooky_season.json"
+    },
+    {
+      "path": "config/fancymenu/user_variables.db",
+      "sha256": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823",
+      "size": 23,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fancymenu/user_variables.db"
+    },
+    {
+      "path": "config/farmandcharm.toml",
+      "sha256": "154f39438ed32c86edba2a0eb1bd1407a04daf3230ea3f37bbaa7bb1f33e7ccf",
+      "size": 4416,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/farmandcharm.toml"
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "sha256": "940f68676859e852c600974c4776e986453ce7d3b2cf27ac156535e26c160e11",
+      "size": 478,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/farmersdelight-client.toml"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "sha256": "459c4d9fcf137f0533da3280349f2abe51510497632130cbc23507dd121b1bd8",
+      "size": 3930,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/farmersdelight-common.toml"
+    },
+    {
+      "path": "config/farmersrespite-common.toml",
+      "sha256": "4ae780256c98ad13138e0d1edfc6e2a10abfefee24b710e5a1056687641cb6e7",
+      "size": 166,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/farmersrespite-common.toml"
+    },
+    {
+      "path": "config/faunify-client.toml",
+      "sha256": "fa42fe6bfe8c9cf0f3eea8ea7cf17e31d7689acf91c66da7d2871e4409581910",
+      "size": 1252,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/faunify-client.toml"
+    },
+    {
+      "path": "config/faunify-common.toml",
+      "sha256": "ab279721550937f3817375ffc725ed57a0f0926edca2274ff8e28aa063139aba",
+      "size": 1016,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/faunify-common.toml"
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "sha256": "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6",
+      "size": 1516,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ferritecore-mixin.toml"
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "sha256": "91830a62c24898b197ea5a244924e8b9388bd72c50e4ba4e91efa21264168716",
+      "size": 623,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/flywheel-client.toml"
+    },
+    {
+      "path": "config/fml.toml",
+      "sha256": "cc736909b606c52474eb6866f296e5f653c0f8d527dd97f921440797d533ba72",
+      "size": 1148,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fml.toml"
+    },
+    {
+      "path": "config/forge-client.toml",
+      "sha256": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc",
+      "size": 1628,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/forge-client.toml"
+    },
+    {
+      "path": "config/fzzy_config/keybinds.toml",
+      "sha256": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+      "size": 6403,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/fzzy_config/keybinds.toml"
+    },
+    {
+      "path": "config/godwand-client.json",
+      "sha256": "2df084ee72bed139f3699ae243b67c7299942b73ad6504831d9d7d94c4e5ea45",
+      "size": 570,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/godwand-client.json"
+    },
+    {
+      "path": "config/godwand-server.json",
+      "sha256": "b1a011171eae44002c925bb1a174d46677be808b8175811a96ee78383402fced",
+      "size": 2804,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/godwand-server.json"
+    },
+    {
+      "path": "config/goety/goety-attributes.toml",
+      "sha256": "0d8b44509c38876174ea2cd35c0e577ad492f2690bc847a9f6d1ca2b5be1c5e8",
+      "size": 57507,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety/goety-attributes.toml"
+    },
+    {
+      "path": "config/goety/goety-brews.toml",
+      "sha256": "b62c1570ade672909ddec81b0e9972f275e7b6dde14ffe0cc2a3496006164448",
+      "size": 14095,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety/goety-brews.toml"
+    },
+    {
+      "path": "config/goety/goety-items.toml",
+      "sha256": "d7d2be89d38c4c1c65db1d1e238259d8df2908c21b714b3d13f15f14bbfe56df",
+      "size": 21823,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety/goety-items.toml"
+    },
+    {
+      "path": "config/goety/goety-mobs.toml",
+      "sha256": "b9acd6018fa052a2e6cbf2fcb37e36f0248bde65c2eba139c851b10021136ff1",
+      "size": 41565,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety/goety-mobs.toml"
+    },
+    {
+      "path": "config/goety/goety-spells.toml",
+      "sha256": "7fba797a7c734c48eba1bd20f8ae0ac4a923564fa773ab392beac06f8d4b2bb9",
+      "size": 60671,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety/goety-spells.toml"
+    },
+    {
+      "path": "config/goety/goety.toml",
+      "sha256": "0e16c5e5d9d4379d1941a9e585803581f932c07e0f0fddeda370df35cbf8d24a",
+      "size": 12323,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety/goety.toml"
+    },
+    {
+      "path": "config/goety_cataclysm/goety_cataclysm-attributes.toml",
+      "sha256": "c9097238f2ad575c8de7f9a461f8720d21a9ec48efd8827790b34c40625b2383",
+      "size": 16294,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety_cataclysm/goety_cataclysm-attributes.toml"
+    },
+    {
+      "path": "config/goety_cataclysm/goety_cataclysm-mobs.toml",
+      "sha256": "3a4c02639a28d3601707d48c34a74694c6710d31b099aaaf27e5000520ded8cd",
+      "size": 2734,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety_cataclysm/goety_cataclysm-mobs.toml"
+    },
+    {
+      "path": "config/goety_cataclysm/goety_cataclysm-spells.toml",
+      "sha256": "b3195cc59521cc1cba462a3b5cc24d7aead11a91dc7e670ac442bd0ef3fb5463",
+      "size": 15437,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety_cataclysm/goety_cataclysm-spells.toml"
+    },
+    {
+      "path": "config/goety_revelation.toml",
+      "sha256": "0aa8cc3117efdfdc8b6ecfe5e60f64f5c3458fec2c7ed927da9e6406ada44571",
+      "size": 731,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goety_revelation.toml"
+    },
+    {
+      "path": "config/goetyiron-common.toml",
+      "sha256": "4d5c5993597ceeef751c989150a1246cb3ff1587160d6ffb5007a6422d25e356",
+      "size": 16519,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/goetyiron-common.toml"
+    },
+    {
+      "path": "config/grandsigil-client.toml",
+      "sha256": "3abcc30f099460c871f2c74b658280f50c31e4c4d45564e8c44d4f2fec1dbb44",
+      "size": 1230,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/grandsigil-client.toml"
+    },
+    {
+      "path": "config/grandsigil-common.toml",
+      "sha256": "c82efc34e67c63692a86e83cf98ea8288ed0624f04a7ef6527c6df848a5cef55",
+      "size": 2465,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/grandsigil-common.toml"
+    },
+    {
+      "path": "config/gravestone-client.toml",
+      "sha256": "0f7657373c8cccc3e9f11a79533c0c85c84e68762b65e5c6f9728ca9226873d3",
+      "size": 217,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/gravestone-client.toml"
+    },
+    {
+      "path": "config/gtbcs_spell_lib-client.toml",
+      "sha256": "76bbf6b493d7ce60114c067fffef2abbf41ed77fda50116e53359e83fa235d50",
+      "size": 382,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/gtbcs_spell_lib-client.toml"
+    },
+    {
+      "path": "config/gtbcs_spell_lib-common.toml",
+      "sha256": "770a230b7b479837dbef6791742f713faf1bca1dec8d1ff4b10349a791c9cf5e",
+      "size": 360,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/gtbcs_spell_lib-common.toml"
+    },
+    {
+      "path": "config/guideme.toml",
+      "sha256": "89a3f43b3cb90476c75121fecdd5f77375e6a95bfbd7f8bb057574e70cec660c",
+      "size": 563,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/guideme.toml"
+    },
+    {
+      "path": "config/hammerlib/foil_colors.json",
+      "sha256": "b59479f89fc1e63b20a2dc8eee2c96b102d6e4c80612015539ea3a117dc3741b",
+      "size": 148,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/hammerlib/foil_colors.json"
+    },
+    {
+      "path": "config/hammerlib/main.cfg",
+      "sha256": "90b55bb3d80c55a4fbb649efe851d6f3e263b848f8cfa2bd6b5d5e1aec45bde8",
+      "size": 933,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/hammerlib/main.cfg"
+    },
+    {
+      "path": "config/hammerlib/recipes/modded/hammerlib.json",
+      "sha256": "09558f531693a4ef0ca2d49789b79bbe06e6534cfb1260119ad0730260a1013b",
+      "size": 473,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/hammerlib/recipes/modded/hammerlib.json"
+    },
+    {
+      "path": "config/hammerlib/recipes/modded/improvableskills.json",
+      "sha256": "f58021b18301c9c571a993801631539523855519b84cf33d5cd4918d8010042e",
+      "size": 650,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/hammerlib/recipes/modded/improvableskills.json"
+    },
+    {
+      "path": "config/hammerlib/tags/modded/hammerlib.json",
+      "sha256": "70802862f36b8b7df99900bcafcb995e12676d2c8722e2e20ed1456d05ff4e43",
+      "size": 828,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/hammerlib/tags/modded/hammerlib.json"
+    },
+    {
+      "path": "config/handson_delight.properties",
+      "sha256": "c730f5da68f4295d07724bd479a8de29e24c3a7931d8b68f8f242634c7d75963",
+      "size": 4275,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/handson_delight.properties"
+    },
+    {
+      "path": "config/handson_vanilla.properties",
+      "sha256": "9f04a2796fc3cfa35224cbfdee817d4b04af61585583009cece12b2d3edc2152",
+      "size": 1915,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/handson_vanilla.properties"
+    },
+    {
+      "path": "config/handsonextras.properties",
+      "sha256": "9d708bb9714065ec12f8d978b0c813bf47c94d6bdc644fdd1144f91e3f772a67",
+      "size": 721,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/handsonextras.properties"
+    },
+    {
+      "path": "config/heracles/groups.txt",
+      "sha256": "b626f83e4586f8fabbfe868dbb3d7442a724e394e68ebf766792bedf81818995",
+      "size": 6,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/groups.txt"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_altar.json",
+      "sha256": "c7b38a16c9fd65c1f5c08d92415841b78a4eeaa47e8cc886e69b44acb6303d0b",
+      "size": 699,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_altar.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_essence.json",
+      "sha256": "76be761064eb6eb48d6509ee85591b765f06aa3403a41fb538dda92d7028b100",
+      "size": 788,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_essence.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_gob.json",
+      "sha256": "dbfccb796ec3c171acbf7ff54d0924f663148c488e00f68326719e590c32fad6",
+      "size": 892,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_gob.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_hunt.json",
+      "sha256": "ba079cab68b254592fbb64e7cb1485b99cb57a3e50ba29f41448913528312e4b",
+      "size": 804,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_hunt.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_ignis.json",
+      "sha256": "961bc95e36d1cf7c9faf7f526fcf7d56c1b0de64b72acdc0492a529a14dc8a05",
+      "size": 872,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_ignis.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_inscription.json",
+      "sha256": "7deb204c662fcad2e73583d236c0ce511cedc8fe926d56f414db72b921d930ef",
+      "size": 808,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_inscription.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_iron.json",
+      "sha256": "8824028a705fb93ed1affdfe7317967e4290ad6a83fdadc238b2d12e809402b4",
+      "size": 853,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_iron.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_monstrosity.json",
+      "sha256": "626578d6e26d6bc74bd5a0cb2339558c8db58a1bca594bf42454675bd94db230",
+      "size": 946,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_monstrosity.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_nether.json",
+      "sha256": "060115c881c70ad2b423fe92b418ab5a2070dc90f1496d033d85d6adc49bacf1",
+      "size": 697,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_nether.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_spellbook.json",
+      "sha256": "75da0835c880b568f1c25f69555e9b03a12c6aca7006e11ffd5095e697363c09",
+      "size": 839,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_spellbook.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_start.json",
+      "sha256": "a6b4b154765ed698d0fc8b34159f361975c959faf91bb9432713e46330d5160a",
+      "size": 775,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_start.json"
+    },
+    {
+      "path": "config/heracles/quests/Main/af_totem.json",
+      "sha256": "b721e1882ab31f2fedc80ce9b0e7950d3bb38252846e7a9439c8fb03cbec8dc6",
+      "size": 724,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/quests/Main/af_totem.json"
+    },
+    {
+      "path": "config/heracles/tutorial.html",
+      "sha256": "3ee4fc4dea2619980a842af8e3b992a25d5aa0e3405c693d4d5def280928fa03",
+      "size": 551,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/heracles/tutorial.html"
+    },
+    {
+      "path": "config/herbalbrews.toml",
+      "sha256": "7c4ba324bf4778cd520d4b5ac36a1d475b45265e27f17ff70f8a1d7f53bbebcd",
+      "size": 742,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/herbalbrews.toml"
+    },
+    {
+      "path": "config/icarus.jsonc",
+      "sha256": "3a32deb692d227b3b424a9d2a314309405fb8eeabe859a8c7913f30aaf73d543",
+      "size": 532,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/icarus.jsonc"
+    },
+    {
+      "path": "config/immersive_eating.toml",
+      "sha256": "d8208b7e3a3f68897a88e7fa220419e601d0f6ac8ecae7cbfd8c2029f7fa2d6c",
+      "size": 87,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/immersive_eating.toml"
+    },
+    {
+      "path": "config/immersive_melodies.json",
+      "sha256": "93eed490264b5c01d7eb543ecfc7824f6cddeb1b0824d5a2431e93af4ef3d917",
+      "size": 1209,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/immersive_melodies.json"
+    },
+    {
+      "path": "config/improvableskills.cfg",
+      "sha256": "c569907560a098e5f28ae5535a91e9bea4dc5961ee44399c6f5ce3fa8f5a7cab",
+      "size": 13378,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/improvableskills.cfg"
+    },
+    {
+      "path": "config/incontrol/areas.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/areas.json"
+    },
+    {
+      "path": "config/incontrol/breakevents.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/breakevents.json"
+    },
+    {
+      "path": "config/incontrol/effects.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/effects.json"
+    },
+    {
+      "path": "config/incontrol/events.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/events.json"
+    },
+    {
+      "path": "config/incontrol/experience.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/experience.json"
+    },
+    {
+      "path": "config/incontrol/leftclicks.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/leftclicks.json"
+    },
+    {
+      "path": "config/incontrol/loot.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/loot.json"
+    },
+    {
+      "path": "config/incontrol/phases.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/phases.json"
+    },
+    {
+      "path": "config/incontrol/placeevents.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/placeevents.json"
+    },
+    {
+      "path": "config/incontrol/rightclicks.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/rightclicks.json"
+    },
+    {
+      "path": "config/incontrol/spawn.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/spawn.json"
+    },
+    {
+      "path": "config/incontrol/spawner.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/spawner.json"
+    },
+    {
+      "path": "config/incontrol/summonaid.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/incontrol/summonaid.json"
+    },
+    {
+      "path": "config/irons_spellbooks-client.toml",
+      "sha256": "c02cc14cee5f91bbc236f0392ce7ce05d1a182aacc3ee0dbc8540180c739fdb4",
+      "size": 3575,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/irons_spellbooks-client.toml"
+    },
+    {
+      "path": "config/irons_spellbooks_spell_config/global_config.json",
+      "sha256": "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580",
+      "size": 257,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/irons_spellbooks_spell_config/global_config.json"
+    },
+    {
+      "path": "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt",
+      "sha256": "c68679cde45be2cef0333668128e545bc41961f7b6c279b053138db3a2639e85",
+      "size": 683,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "sha256": "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b",
+      "size": 191,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jade/hide-blocks.json"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "sha256": "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3",
+      "size": 325,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jade/hide-entities.json"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "sha256": "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4",
+      "size": 974,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jade/jade.json"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "sha256": "8bc12f39c3a7ff44262e518cf91b93b645d642ba9630f430bfb236fc05c05cfe",
+      "size": 4155,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jade/plugins.json"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "sha256": "91589bc404d39a687638116486785aa8f36f61902d554d2dbd0f886fdadcafa7",
+      "size": 4446,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jade/sort-order.json"
+    },
+    {
+      "path": "config/jconfig.json",
+      "sha256": "43d78ec1ae094d72b1b48c7257fff414d45474dd3ba147313ce383723546a8c4",
+      "size": 180,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jconfig.json"
+    },
+    {
+      "path": "config/jcraft.json5",
+      "sha256": "3e167159ba5dffbd76f87cee74d31d6de8d23c293c7c4bc682bd42abdb9305cc",
+      "size": 540,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jcraft.json5"
+    },
+    {
+      "path": "config/jei/blacklist.json",
+      "sha256": "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621",
+      "size": 19,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/blacklist.json"
+    },
+    {
+      "path": "config/jei/client/default/jei-client.ini",
+      "sha256": "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54",
+      "size": 16999,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/default/jei-client.ini"
+    },
+    {
+      "path": "config/jei/client/default/jei-colors.ini",
+      "sha256": "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7",
+      "size": 1655,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/default/jei-colors.ini"
+    },
+    {
+      "path": "config/jei/client/default/jei-debug.ini",
+      "sha256": "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806",
+      "size": 1174,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/default/jei-debug.ini"
+    },
+    {
+      "path": "config/jei/client/default/jei-mod-id-format.ini",
+      "sha256": "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1",
+      "size": 863,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/default/jei-mod-id-format.ini"
+    },
+    {
+      "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
+      "sha256": "24f962bf6c4f63090ed1dc6965cb382daa6fd10058cdf9e1c7b12e49f7272960",
+      "size": 1656,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/ingredient-list-mod-sort-order.ini"
+    },
+    {
+      "path": "config/jei/client/ingredient-list-type-sort-order.ini",
+      "sha256": "b15a68b78d2d68130360c3d914996465de4844e1a83b5be7ddcd13db435848e1",
+      "size": 273,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/ingredient-list-type-sort-order.ini"
+    },
+    {
+      "path": "config/jei/client/recipe-category-sort-order.ini",
+      "sha256": "d1526ea309747c421d24f09a2a71bf3f9a89b4be44d121fb387b5ed93bb52259",
+      "size": 5869,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/client/recipe-category-sort-order.ini"
+    },
+    {
+      "path": "config/jei/server/world/default/jei-server.ini",
+      "sha256": "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2",
+      "size": 760,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/server/world/default/jei-server.ini"
+    },
+    {
+      "path": "config/jei/world/local/New World (1)/lookupHistory.ini",
+      "sha256": "73860f9d55b5f805f2ef5078c780428e2f35effab3f58841c0c8d5047e6022e5",
+      "size": 228,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/jei/world/local/New%20World%20(1)/lookupHistory.ini"
+    },
+    {
+      "path": "config/kaleidoscope_chinesefood-common.toml",
+      "sha256": "95071962a38da2190d78e77d5aee75d427c3c748e6f82339566b08d5b433c2f6",
+      "size": 161,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/kaleidoscope_chinesefood-common.toml"
+    },
+    {
+      "path": "config/kaleidoscope_cookery-client.toml",
+      "sha256": "d565940c49ea80f51d041e8abf15afa383e395a9ec42ad19082cb70c6a92ec0f",
+      "size": 118,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/kaleidoscope_cookery-client.toml"
+    },
+    {
+      "path": "config/kaleidoscope_cookery-common.toml",
+      "sha256": "40f6578c986223692cb45c05b905c889bd3bbf237c0c5d1171a6422bf81734c4",
+      "size": 1227,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/kaleidoscope_cookery-common.toml"
+    },
+    {
+      "path": "config/kaleidoscope_grilling-common.toml",
+      "sha256": "7a009c4e0a2a1c67c84515a5d78d340c2cc1291167022b3691760ba7d919dd93",
+      "size": 3784,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/kaleidoscope_grilling-common.toml"
+    },
+    {
+      "path": "config/kaleidoscope_tavern-common.toml",
+      "sha256": "48a9c6fd9824d773893809fd21557b9c738e15b3fdeb305ec309d60a1be4d565",
+      "size": 871,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/kaleidoscope_tavern-common.toml"
+    },
+    {
+      "path": "config/kaleidoscope_world_liquor-common.toml",
+      "sha256": "6475ea826a10361c18444e76bb43c0ad76e8053e9c726c38c9c16e72aca4666c",
+      "size": 132,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/kaleidoscope_world_liquor-common.toml"
+    },
+    {
+      "path": "config/konkrete/locals/de_de.local",
+      "sha256": "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef",
+      "size": 369,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/konkrete/locals/de_de.local"
+    },
+    {
+      "path": "config/konkrete/locals/en_us.local",
+      "sha256": "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a",
+      "size": 426,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/konkrete/locals/en_us.local"
+    },
+    {
+      "path": "config/konkrete/locals/pl_pl.local",
+      "sha256": "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8",
+      "size": 313,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/konkrete/locals/pl_pl.local"
+    },
+    {
+      "path": "config/konkrete/locals/pt_br.local",
+      "sha256": "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c",
+      "size": 322,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/konkrete/locals/pt_br.local"
+    },
+    {
+      "path": "config/lootbeams/custom_config.toml",
+      "sha256": "c7568506ab9963acc611408b788a369d4303e12272946d3e15a33345a7291d00",
+      "size": 740,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/lootbeams/custom_config.toml"
+    },
+    {
+      "path": "config/lootbeams/dynamic_config.toml",
+      "sha256": "021f56b14af3b51b4a93560859c99c074fa43abab2dfeaec0eff511d682253c8",
+      "size": 114,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/lootbeams/dynamic_config.toml"
+    },
+    {
+      "path": "config/lootbeams/light_config.toml",
+      "sha256": "77164befce939060536a630b4a79149e1b444ec05f6ab9a44d8dc37b72c7e83f",
+      "size": 910,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/lootbeams/light_config.toml"
+    },
+    {
+      "path": "config/lootbeams/loot_information_config.toml",
+      "sha256": "f30b176f1d138696c8d41ff1ba8cccf3cddc168ebe26dc93116d1de159aba11d",
+      "size": 556,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/lootbeams/loot_information_config.toml"
+    },
+    {
+      "path": "config/lootbeams/sound_config.toml",
+      "sha256": "88e3ee984d86ee074c45496c7006ab2394ad50de30531d4c3758c0739af27eb8",
+      "size": 208,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/lootbeams/sound_config.toml"
+    },
+    {
+      "path": "config/mahoutsukai-client.toml",
+      "sha256": "20e21e28b8f27dee459bf35f2d8fd17a04e39d34e2af8158a311b5e31d987194",
+      "size": 2147,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/mahoutsukai-client.toml"
+    },
+    {
+      "path": "config/mezz_config/client/default/settings.ini",
+      "sha256": "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249",
+      "size": 1452,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/mezz_config/client/default/settings.ini"
+    },
+    {
+      "path": "config/minecraft-cursor.json",
+      "sha256": "b34344feda5d4b3630a736cf373c0a30c1b72b705dabd4a71c39dfd83f5920e0",
+      "size": 1865,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/minecraft-cursor.json"
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "sha256": "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66",
+      "size": 107,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/modernfix-common.toml"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "sha256": "f738d5dc88bfd491159c3e2bfb314a13a9f69ae5590a0ffa2daed6a6b324a36c",
+      "size": 32125,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/modernfix-mixins.properties"
+    },
+    {
+      "path": "config/modonomicon-client.toml",
+      "sha256": "ac399eabe0ff6b5dffc5c39469ab794394375525af0eefcc8c45b71213eb83f3",
+      "size": 567,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/modonomicon-client.toml"
+    },
+    {
+      "path": "config/moonlight-client.toml",
+      "sha256": "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08",
+      "size": 1027,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/moonlight-client.toml"
+    },
+    {
+      "path": "config/moonlight-common.toml",
+      "sha256": "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf",
+      "size": 1023,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/moonlight-common.toml"
+    },
+    {
+      "path": "config/occultism-client.toml",
+      "sha256": "2da918542d7e57dad43c0b0614f5d79ddf67989016a71ef2d61344163edd7f1e",
+      "size": 2350,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/occultism-client.toml"
+    },
+    {
+      "path": "config/oculus.properties",
+      "sha256": "44e1fc7cb728dc633dbac4f9fd9216df6562930dfc34efd4a5070a516afce699",
+      "size": 286,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/oculus.properties"
+    },
+    {
+      "path": "config/ok_zoomer/config.json5",
+      "sha256": "77ad8c63a215bfec82bb2402d808fa02086ce7b9a500a7fb2fe2792dc68d5e67",
+      "size": 7436,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ok_zoomer/config.json5"
+    },
+    {
+      "path": "config/origins-common.toml",
+      "sha256": "bec32c4ca4565fc9281cc6c24b143cfdc6fa449bfd666aaa052f3e1b5142c15e",
+      "size": 88850,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/origins-common.toml"
+    },
+    {
+      "path": "config/origins_classes-client.toml",
+      "sha256": "6d7791efb46d0e3f5369fb240d491348814d7245c408eadb0751029fdde5cf27",
+      "size": 59,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/origins_classes-client.toml"
+    },
+    {
+      "path": "config/overflowingbars-client.toml",
+      "sha256": "95eff954328b6ce0d67ab9a0f6e6893f89c4b7784484ea49633a5b6231d846fa",
+      "size": 3119,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/overflowingbars-client.toml"
+    },
+    {
+      "path": "config/packetfixer.properties",
+      "sha256": "ff404335effba94a1d41eb250475f02deeb65d9ac2995b2ded2d74b6420fa94a",
+      "size": 488,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/packetfixer.properties"
+    },
+    {
+      "path": "config/patchouli-client.toml",
+      "sha256": "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068",
+      "size": 1091,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/patchouli-client.toml"
+    },
+    {
+      "path": "config/pehkui-client.toml",
+      "sha256": "18741b2cf056e7609eac3dabe966569a12a819ab03e083c873c85c27a52929a7",
+      "size": 138,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/pehkui-client.toml"
+    },
+    {
+      "path": "config/pehkui-common.toml",
+      "sha256": "8a4afcf7a631191fbe6a1416b4d16f55584deb22dd90ec7ec337fdf444a92ba7",
+      "size": 407,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/pehkui-common.toml"
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "sha256": "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8",
+      "size": 619,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/ponder-client.toml"
+    },
+    {
+      "path": "config/refurbished_furniture.client.toml",
+      "sha256": "f151762bc99261b0244618cb3cc856e4d1fe089b6cf9eaf7b23c42a9fbc57970",
+      "size": 1177,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/refurbished_furniture.client.toml"
+    },
+    {
+      "path": "config/refurbished_furniture.server.toml",
+      "sha256": "09e3ab2f16e780ea08ca7207dc41066d94afe50a072ecd811a2b14d6425c69bc",
+      "size": 8209,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/refurbished_furniture.server.toml"
+    },
+    {
+      "path": "config/relics.yaml",
+      "sha256": "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278",
+      "size": 521,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/relics.yaml"
+    },
+    {
+      "path": "config/remnant/bosses/forgotten_watcher.json",
+      "sha256": "74e082a7f57203e3f9b2845db9543b4d4c1f7cbe5dee76555d0699fe9d647dc7",
+      "size": 1001,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/forgotten_watcher.json"
+    },
+    {
+      "path": "config/remnant/bosses/forgotten_watcher_summon.json",
+      "sha256": "3f52c7a80d84a135a54abede42d810449f324904c89e7e2dd2135cc3a1a968a9",
+      "size": 328,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/forgotten_watcher_summon.json"
+    },
+    {
+      "path": "config/remnant/bosses/gravebound_warden.json",
+      "sha256": "ae7f1192016388dc5d4f57f0b053606dd7dadc8a19e683d3e06a77ab74a61eb4",
+      "size": 1075,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/gravebound_warden.json"
+    },
+    {
+      "path": "config/remnant/bosses/gravebound_warden_summon.json",
+      "sha256": "843ce1d51eafa6a8a823c1e18eeba486ea4196015f3ce082b1172b267c3c22ac",
+      "size": 313,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/gravebound_warden_summon.json"
+    },
+    {
+      "path": "config/remnant/bosses/hollow_sovereign.json",
+      "sha256": "0169a9eb457771c84b1a9774ecf6b6728465f16fe7e8ae9c2f8986856f74a5eb",
+      "size": 1041,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/hollow_sovereign.json"
+    },
+    {
+      "path": "config/remnant/bosses/hollow_sovereign_summon.json",
+      "sha256": "a67d80a66f53c08dbb6ad2a70e615130edf673847e520f1c0795c27970d69cae",
+      "size": 330,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/hollow_sovereign_summon.json"
+    },
+    {
+      "path": "config/remnant/bosses/ossukage.json",
+      "sha256": "4078df73a352a27760724d8457e408a0279d6d2180af6d1586c95256d2cb03b0",
+      "size": 578,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/ossukage.json"
+    },
+    {
+      "path": "config/remnant/bosses/ossukage_summon.json",
+      "sha256": "ad5deb67eaccf411e080aa4dd67bd648822a73b4ff7310518858f79d58c14807",
+      "size": 310,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/bosses/ossukage_summon.json"
+    },
+    {
+      "path": "config/remnant/client/presentation.json",
+      "sha256": "779112dfab378747eb2f6c82a361d578e2d46e07ea4741b02c348f9d490e807a",
+      "size": 97,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/client/presentation.json"
+    },
+    {
+      "path": "config/remnant/items/ossukage_sword.json",
+      "sha256": "adb9d6a98f0fb754b5fa5e5776ee5b4987db4bbfdeb029ac644dc4d7ec9979a8",
+      "size": 211,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/items/ossukage_sword.json"
+    },
+    {
+      "path": "config/remnant/main.json",
+      "sha256": "cb8dc07e0e81a824fa4e8ca9b7590b13693af208a5f822d6f4671b7b4363f419",
+      "size": 84,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/main.json"
+    },
+    {
+      "path": "config/remnant/monsters/ancient_vessel.json",
+      "sha256": "0213c5801e8382015fb7d601d143e95a33b8cef4f1fa470258ebee8cf785654f",
+      "size": 295,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/ancient_vessel.json"
+    },
+    {
+      "path": "config/remnant/monsters/ashbound_crawler.json",
+      "sha256": "96d45f8582ef0ebb832da6a47e67a916022d87e6e6b704ccd3672c8d71159d5e",
+      "size": 323,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/ashbound_crawler.json"
+    },
+    {
+      "path": "config/remnant/monsters/burial_guardian.json",
+      "sha256": "4c4caf505d95405fd895843350f2a8c9879846b68a0e7ce2f116992f0cffd643",
+      "size": 384,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/burial_guardian.json"
+    },
+    {
+      "path": "config/remnant/monsters/catacomb_rat.json",
+      "sha256": "bd86a244fb144cf7d1bab3778db8147310c431dec0ce96b8c1e3e4f359eb1db7",
+      "size": 258,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/catacomb_rat.json"
+    },
+    {
+      "path": "config/remnant/monsters/crypt_lurker.json",
+      "sha256": "86e29ec9c185d17ef08e4069fd39d30120139df578826c861dcb60357ed2ecde",
+      "size": 277,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/crypt_lurker.json"
+    },
+    {
+      "path": "config/remnant/monsters/ember_servitor.json",
+      "sha256": "02e9ee9490ba6fa163223e9a043afce8faa00d06e58af7d10e1f1365f06dcfa2",
+      "size": 360,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/ember_servitor.json"
+    },
+    {
+      "path": "config/remnant/monsters/fallen_standard_bearer.json",
+      "sha256": "405f1323df4b371841f4f3ea861b44870b39d8a691e1b9cdb7b0caa155f2d26f",
+      "size": 200,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/fallen_standard_bearer.json"
+    },
+    {
+      "path": "config/remnant/monsters/gravebound_soldier.json",
+      "sha256": "7dfde8ff11390955fce9dad8caf4aa7a2b3885144c813aabb5377d0cac3ebf95",
+      "size": 217,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/gravebound_soldier.json"
+    },
+    {
+      "path": "config/remnant/monsters/hollow_arbalist.json",
+      "sha256": "b4d581ca1c94f8990feeb676fdbc3d63283e9efc6922abea1227d7c8f11a6250",
+      "size": 271,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/hollow_arbalist.json"
+    },
+    {
+      "path": "config/remnant/monsters/hollow_sentinel.json",
+      "sha256": "45af05a7d2439e05ac0de085068790953903da8cf7ab1da23c11e075ce2345cf",
+      "size": 249,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/hollow_sentinel.json"
+    },
+    {
+      "path": "config/remnant/monsters/lost_pilgrim.json",
+      "sha256": "b2dc4b3c73a3137522f1f74511d84ccab37860899b9dcada5a0347616b4b1e6b",
+      "size": 239,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/lost_pilgrim.json"
+    },
+    {
+      "path": "config/remnant/monsters/memory_wraith.json",
+      "sha256": "bdf94f1c8444f39719be45a727a23a939ccc06f39ba38a6d7a3db1652f1bf2cb",
+      "size": 352,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/memory_wraith.json"
+    },
+    {
+      "path": "config/remnant/monsters/relic_stalker.json",
+      "sha256": "cbdd21f721e1790d39099e9479580f3ada6767671cca474bed5f2555a6d22ad3",
+      "size": 375,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/relic_stalker.json"
+    },
+    {
+      "path": "config/remnant/monsters/rusted_guardian.json",
+      "sha256": "ea7a8be93976ceec102221edbc0f0e97545722a83b075b431da5ebc21d2d83f4",
+      "size": 318,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/rusted_guardian.json"
+    },
+    {
+      "path": "config/remnant/monsters/shardling.json",
+      "sha256": "f8bcabad0ccde2b877fa2ca6860ea8606675ea7eee177442e7cbb44d1d7a0607",
+      "size": 320,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/shardling.json"
+    },
+    {
+      "path": "config/remnant/monsters/soul_collector.json",
+      "sha256": "f8c55472a430df025899e484014e989463eb9e59d65d04c2373651fd3453a705",
+      "size": 541,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/soul_collector.json"
+    },
+    {
+      "path": "config/remnant/monsters/soul_wisp.json",
+      "sha256": "91082415dbfe644046a55f15a503e5670016658e767f65958d908a368312d4e2",
+      "size": 75,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/soul_wisp.json"
+    },
+    {
+      "path": "config/remnant/monsters/soulbound_knight.json",
+      "sha256": "83794959edbbd86e61cdca3b82a3dcbce48d5c8d487f1c936c8ddbf39220411e",
+      "size": 253,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/soulbound_knight.json"
+    },
+    {
+      "path": "config/remnant/monsters/spectral_royal_guard.json",
+      "sha256": "92bb99a93e7fbeb92e9ccca7501c6838a87ebb9aa13727b722cdfce463eb34c9",
+      "size": 306,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/monsters/spectral_royal_guard.json"
+    },
+    {
+      "path": "config/remnant/realm/realm.json",
+      "sha256": "5480bc0deff002ef8540f83401a881cf4c6074fee4c232e5395ab4eb4946dd78",
+      "size": 301,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/remnant/realm/realm.json"
+    },
+    {
+      "path": "config/resourceful-config-web.json",
+      "sha256": "0d50c51e0ff71c64aba592e4481307ff03c0b9dd60c4b0c62c1ba7f129d823b2",
+      "size": 196,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/resourceful-config-web.json"
+    },
+    {
+      "path": "config/revelationfix/goety-modify-client.toml",
+      "sha256": "beed2d1f1504c62822465a70f3b506b66a3d5f2333384325af6f4b54869d2f70",
+      "size": 198,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/goety-modify-client.toml"
+    },
+    {
+      "path": "config/revelationfix/goety-modify-common.toml",
+      "sha256": "5e00779d499f84c6e27854baa034bccdda1f54093765233e1da598a2f46f1874",
+      "size": 940,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/goety-modify-common.toml"
+    },
+    {
+      "path": "config/revelationfix/revelationfix-block.toml",
+      "sha256": "ae507d5cfa4ae8651fc304d6dcd206a9662ef33d876c736648deba4428113643",
+      "size": 1323,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/revelationfix-block.toml"
+    },
+    {
+      "path": "config/revelationfix/revelationfix-client.toml",
+      "sha256": "5e2c73453794c0a617e31bf5d7485046a487b242bc195e7cd433d020ad9e0903",
+      "size": 971,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/revelationfix-client.toml"
+    },
+    {
+      "path": "config/revelationfix/revelationfix-common.toml",
+      "sha256": "cf1549961da7f1e3b3d45d5a691d1b96d1528f57910fa8579174d3546ea8b918",
+      "size": 5455,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/revelationfix-common.toml"
+    },
+    {
+      "path": "config/revelationfix/revelationfix-entity.toml",
+      "sha256": "656614189535b7c2c43c8d0f13c057b1e24dc34940b303073584a9d7aa7693e1",
+      "size": 9199,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/revelationfix-entity.toml"
+    },
+    {
+      "path": "config/revelationfix/revelationfix-item.toml",
+      "sha256": "2990e6ed1185997bc8e84e721c2b43078896d105253cd6f65e683925adf5eab8",
+      "size": 5313,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/revelationfix-item.toml"
+    },
+    {
+      "path": "config/revelationfix/revelationfix-modpack-common.toml",
+      "sha256": "49dabb67e174ce6ae7d7d420cc7c03a4d074118e65d67d974f0e69ea1477669c",
+      "size": 645,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/revelationfix/revelationfix-modpack-common.toml"
+    },
+    {
+      "path": "config/simulated-client.toml",
+      "sha256": "5cd822e70e5c9b4ef4ff328fb55a41c19afb209691cff94171d5d62badc243e4",
+      "size": 951,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/simulated-client.toml"
+    },
+    {
+      "path": "config/skilltree-client.toml",
+      "sha256": "1019a5094c566633f9e7bff77038fcd2ec966cbd824fc337460814e2752a79f1",
+      "size": 56,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/skilltree-client.toml"
+    },
+    {
+      "path": "config/skilltree-common.toml",
+      "sha256": "d0a188aade923e3cc0fba7929a2e7c35341d939418bed5ec650a91384ca19b59",
+      "size": 2257,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/skilltree-common.toml"
+    },
+    {
+      "path": "config/skinrestorer/config.json",
+      "sha256": "f534c528527dec2b5d13f9817b97179ba4107bec810d2ed4c605876a37b8b79f",
+      "size": 1206,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/skinrestorer/config.json"
+    },
+    {
+      "path": "config/skinrestorer/mojang_profile_cache.json",
+      "sha256": "5c4c14c81d9a1aa8d927091f03d5cae29b45f555fdaab0ac792c92fe3c67da3b",
+      "size": 211,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/skinrestorer/mojang_profile_cache.json"
+    },
+    {
+      "path": "config/smokeleafindustries-common.toml",
+      "sha256": "2fd5e26b2dccacef2e9d91fde4fd3882a78edee1fcf97950ba2d91a64bc2f239",
+      "size": 5523,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/smokeleafindustries-common.toml"
+    },
+    {
+      "path": "config/sparsestructures.json5",
+      "sha256": "75a830a8a005a44bbc21b51066d54558f6dd1fa61960e9fedd173ade24913725",
+      "size": 1901,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/sparsestructures.json5"
+    },
+    {
+      "path": "config/terrablender.toml",
+      "sha256": "11ef4c2666fa094b456310710c2b5cb8babbd71982d4d187c9a80ad4011d8014",
+      "size": 552,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/terrablender.toml"
+    },
+    {
+      "path": "config/terramity-client-config.toml",
+      "sha256": "11129df13229ef31931c149cd56cba5bd57be291ff46f15fe857834c32c371cd",
+      "size": 96,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/terramity-client-config.toml"
+    },
+    {
+      "path": "config/toms_storage-common.toml",
+      "sha256": "cb2644a6bbca7895ef4ff9a7237a51302839493c7d7e9ffbea74e8bc93494b64",
+      "size": 910,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/toms_storage-common.toml"
+    },
+    {
+      "path": "config/transition.json",
+      "sha256": "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+      "size": 97,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/transition.json"
+    },
+    {
+      "path": "config/travelersbackpack-client.toml",
+      "sha256": "7de49810acab8c9d8a621f467812988f4db4199f264a7e1cff269e5804952549",
+      "size": 1734,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/travelersbackpack-client.toml"
+    },
+    {
+      "path": "config/travelersbackpack-common.toml",
+      "sha256": "97f3f2c756e2ecc39642f664f7bf0ede8a90f906c8c8fa9f90ad354c6c045358",
+      "size": 201,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/travelersbackpack-common.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-armors.toml",
+      "sha256": "d8e7b4be03ebf78eb17a0e06dc5fc84b6c2c56beb65d9b3b6e5b8b54ef4d91fb",
+      "size": 4280,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-armors.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-client.toml",
+      "sha256": "afb0be201d459943672405bc2b388ebbea262a1822a9d885d25e54be3bbdbb23",
+      "size": 2995,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-client.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-common.toml",
+      "sha256": "ee55e44a0dc9faeaaeded25653c59c700cd5919a7a5e0d47a969bd9dbde78679",
+      "size": 864,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-common.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-dependency_items_attribute.toml",
+      "sha256": "63b8078f989e29ef4f77e599a326dda22f862dc6b3b5de53ed86b72f62cb5011",
+      "size": 807,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-dependency_items_attribute.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-entity.toml",
+      "sha256": "49832ec0d7cc036dc5e48a741e0dd4cf3949aac149f432d78915e9366b3b32e8",
+      "size": 1187,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-entity.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-spells.toml",
+      "sha256": "dc102a08c1a02960ca98d4c4aa5bef3b99811e3ae965deeb185ad1ebaa4e1070",
+      "size": 6305,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-spells.toml"
+    },
+    {
+      "path": "config/traveloptics/traveloptics-weapons.toml",
+      "sha256": "6d19fdcd132627a3d3b78e83c3fced22d88997e1e3b826cf06a63e9cc5a16a69",
+      "size": 10323,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/traveloptics/traveloptics-weapons.toml"
+    },
+    {
+      "path": "config/trender.json",
+      "sha256": "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2",
+      "size": 44,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/trender.json"
+    },
+    {
+      "path": "config/vampiresdelight-client.toml",
+      "sha256": "38cd7eabfc0ee014c2f302ec5810ea770a008f6964da4aa2849693c5da71ebdf",
+      "size": 2172,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vampiresdelight-client.toml"
+    },
+    {
+      "path": "config/vampiresdelight-common.toml",
+      "sha256": "9f47b5632bf99e79e5d3e42d5cbac0c0859719774ae489905728743e29e29c57",
+      "size": 2632,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vampiresdelight-common.toml"
+    },
+    {
+      "path": "config/vampiresneedumbrellas-common.toml",
+      "sha256": "e92ed4dd586a1e3a931d8cf68f527d35dcbd591c2df5435aa50e4db0af691c30",
+      "size": 1848,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vampiresneedumbrellas-common.toml"
+    },
+    {
+      "path": "config/vampirism-client.toml",
+      "sha256": "bb187bf42d19e4fddf70b358c5053408b0db4811e725447ed3eebef04a45e063",
+      "size": 2326,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vampirism-client.toml"
+    },
+    {
+      "path": "config/vampirism-common.toml",
+      "sha256": "31729c85f4b1d5f12d638cd56e57e7f8d91008fa5c066d7f974b26d34cf65dbf",
+      "size": 2017,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vampirism-common.toml"
+    },
+    {
+      "path": "config/vampirism_integrations-common.toml",
+      "sha256": "316163adfac1323943d84b20ba3cbc665680d751246e5b0ad9c9bf1cfe15490e",
+      "size": 185,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vampirism_integrations-common.toml"
+    },
+    {
+      "path": "config/vinery.toml",
+      "sha256": "fe8acd27cd79406ce57b35ef6c41fe2641faab6ce230e94e17554ca188b77e5f",
+      "size": 2933,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vinery.toml"
+    },
+    {
+      "path": "config/visual_keybinder.toml",
+      "sha256": "fbd81a02857e1fd9aff77169483416b0526be079f752e6d2ab1be53c71a49cba",
+      "size": 860,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/visual_keybinder.toml"
+    },
+    {
+      "path": "config/vortylib-client.toml",
+      "sha256": "77e55147a598f98d99660165af2efa27e87ccc47c5495034617ba798035b8918",
+      "size": 413,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/vortylib-client.toml"
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "sha256": "4cf1d13d8827bcdce75acadb1f3ea24732fd6fa6575ec8a261a37b21c481674d",
+      "size": 6956,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/waystones-common.toml"
+    },
+    {
+      "path": "config/weaversparadise-client.toml",
+      "sha256": "98f746ee261a37398ac74f49542fd349d645a1689e189d9bbbb4c475fb1b747d",
+      "size": 1890,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/weaversparadise-client.toml"
+    },
+    {
+      "path": "config/weaversparadise-common.toml",
+      "sha256": "75336e1bf6bcc8a9b56f65c349f187f7d3ace6894f6c5e2d5b39f10254d3a52a",
+      "size": 101,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/weaversparadise-common.toml"
+    },
+    {
+      "path": "config/werewolves-client.toml",
+      "sha256": "ae4ebd13aeb497567d9b226de69fe13595bb93b82b7d05cd4b950612f078eb83",
+      "size": 278,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/werewolves-client.toml"
+    },
+    {
+      "path": "config/werewolves-common.toml",
+      "sha256": "a302f9882aa0e72c9f791b4f27af93f3940bb71c050004cb03dd9f6497c4f15b",
+      "size": 338,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/werewolves-common.toml"
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
+      "size": 26,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/lib/client.cfg"
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
+      "size": 236,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/lib/common.cfg"
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
+      "size": 121,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/lib/profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "size": 75,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/lib/server_profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/client.cfg",
+      "sha256": "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f",
+      "size": 235,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/minimap/client.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/common.cfg",
+      "sha256": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0",
+      "size": 147,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/minimap/common.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "sha256": "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8",
+      "size": 5531,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/minimap/default_radar_categories_client.json"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_server.json",
+      "sha256": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd",
+      "size": 4597,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/minimap/default_radar_categories_server.json"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "sha256": "53b57c6a7bc117d6c2bc7a1fa8f1e5cbc963946d10f0de22fa55d2cb0929285e",
+      "size": 3737,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/minimap/profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "size": 75,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaero/minimap/server_profiles/default.cfg"
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "sha256": "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c",
+      "size": 123,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaerohud.txt"
+    },
+    {
+      "path": "config/xaeropatreon.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xaeropatreon.txt"
+    },
+    {
+      "path": "config/xanders_dynamic_magic-client.toml",
+      "sha256": "88db93caadf6971e46f7966f255f1b53ac5336fe6c9fb78b930ae69564a5d2fc",
+      "size": 28754,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xanders_dynamic_magic-client.toml"
+    },
+    {
+      "path": "config/xanders_dynamic_magic-common.toml",
+      "sha256": "a58ee1b33887c17811727657b243735916d2a24c6b1d6081e1ccb1a63c2f0c05",
+      "size": 163504,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/bc0746778b57c3d579ef9d367e635d16f90538ed0c946dd7079579b844d78dea/config/xanders_dynamic_magic-common.toml"
+    },
     {
       "path": "mods/AltOriginGui-forge-1.20.1-1.1.2.jar",
       "sha256": "dfd57a266c8098378a523b732777d483d2e8c1c209432037e981feb79bc727f3",
@@ -39,10 +2157,22 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/7e21b6780a52b7033db19fada7fe2fd4ab4dba61b9a212e5867349a3ee9824cd.bin"
     },
     {
+      "path": "mods/Chunky-1.3.146.jar",
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+      "size": 341451,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141.bin"
+    },
+    {
       "path": "mods/Corgilib-Forge-1.20.1-4.0.3.5.jar",
       "sha256": "6879c214e0793278e14105b70d085ba218551c39daa78c846273030278bef350",
       "size": 318765,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/6879c214e0793278e14105b70d085ba218551c39daa78c846273030278bef350.bin"
+    },
+    {
+      "path": "mods/DungeonsArise-1.20.x-2.1.58-release.jar",
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "size": 8762342,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90.bin"
     },
     {
       "path": "mods/EndingLibrary-1.20.1-2.2.3-all.jar",
@@ -379,12 +2509,6 @@
       "sha256": "12fe19e2bbacda90240dc71773590e055b27977dd1ba217806c06bbb4e3a9975",
       "size": 101393,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/12fe19e2bbacda90240dc71773590e055b27977dd1ba217806c06bbb4e3a9975.bin"
-    },
-    {
-      "path": "mods/diegesis-forge-1.20.1-1.0.0-beta.23.jar",
-      "sha256": "fadfb7117487ab2f9ab74cb3fd3aa6b67eb49d5c965a614bbe9fdd54394eacfb",
-      "size": 1747404,
-      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/fadfb7117487ab2f9ab74cb3fd3aa6b67eb49d5c965a614bbe9fdd54394eacfb.bin"
     },
     {
       "path": "mods/diegesis-forge-1.20.1-1.0.0-beta.30.jar",
@@ -895,6 +3019,12 @@
       "sha256": "57cd3f277b873f77336a76dd29dbc169732577a595b69d09cbf4e48fc4a01ae0",
       "size": 748210,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/57cd3f277b873f77336a76dd29dbc169732577a595b69d09cbf4e48fc4a01ae0.bin"
+    },
+    {
+      "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+      "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+      "size": 536782,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80.bin"
     },
     {
       "path": "mods/weaversparadise-1.6.4.1.jar",
