@@ -1,0 +1,336 @@
+
+#Endsoul: настройки босса. Файл можно менять при запущенной игре, босс подхватит новые числа сразу.
+[general]
+	#На сколько растёт здоровье босса за каждого дополнительного игрока рядом (0.35 = +35%)
+	#Range: 0.0 ~ 10.0
+	extraHealthPerPlayer = 0.35
+	#Один удар по боссу не снимет больше этой доли здоровья фазы (защита от сверхсильного оружия). 1.0 = без ограничения
+	#Range: 0.001 ~ 1.0
+	maxHitTakenPercent = 0.1
+	#Одно лечащее заклинание восстановит не больше этой доли здоровья фазы
+	#Range: 0.0 ~ 1.0
+	maxSpellHealPercent = 0.05
+	#Через сколько секунд без живых игроков рядом босс восстанавливается и возвращается к первой фазе. 0 = никогда
+	#Range: 0.0 ~ 100000.0
+	resetSecondsWithoutPlayers = 25.0
+	#Опыт за победу
+	#Range: 0 ~ 1000000
+	experience = 1500
+	#Музыка босса
+	music = true
+	#Затемнение экрана и тьма при переходе в третью фазу
+	cinematics = true
+	#Дублировать речь босса в чат
+	speechInChat = false
+	#Тратится ли Сердце затмения при призыве
+	consumeSummonItem = true
+	#Добыча: "мод:предмет; минимум; максимум; шанс" (шанс 1.0 = всегда)
+	drops = ["endsoul:eclipse_soul; 1; 1; 1.0", "endsoul:endsoul_blade; 1; 1; 0.35", "minecraft:nether_star; 1; 2; 1.0", "minecraft:netherite_ingot; 2; 4; 1.0", "minecraft:echo_shard; 4; 8; 1.0", "minecraft:enchanted_golden_apple; 1; 2; 0.5", "irons_spellbooks:legendary_ink; 1; 3; 1.0", "irons_spellbooks:eldritch_manuscript; 1; 1; 0.5"]
+
+#Защитный плащ: босс уклоняется от любого урона, а ударивший его игрок получает проклятие
+[shroud]
+	#Сколько секунд держится плащ
+	#Range: 0.5 ~ 60.0
+	durationSeconds = 3.0
+	#Длительность проклятия в секундах
+	#Range: 0.5 ~ 600.0
+	curseSeconds = 5.0
+	#Снижение урона от магии у проклятого (0.30 = -30%)
+	#Range: 0.0 ~ 1.0
+	curseSpellPowerLoss = 0.3
+	#Снижение сопротивления магии (0.30 = получает на 30% больше)
+	#Range: 0.0 ~ 10.0
+	curseMagicResistLoss = 0.3
+	#Замедление (0.30 = -30% скорости)
+	#Range: 0.0 ~ 1.0
+	curseSlow = 0.3
+	#Оглушение после проклятия в секундах
+	#Range: 0.0 ~ 60.0
+	stunSeconds = 1.0
+
+#Фаза 1. Павший исповедник: руки, лечение и святая магия
+[phase1]
+	#Здоровье на этой фазе. Больше 1024 работает только с модом AttributeFix (в сборке он есть)
+	#Range: 1.0 ~ 1000000.0
+	health = 600.0
+	#Броня (у полного незеритового комплекта 20)
+	#Range: 0.0 ~ 1000.0
+	armor = 10.0
+	#Твёрдость брони (у незеритового комплекта 12)
+	#Range: 0.0 ~ 1000.0
+	armorToughness = 4.0
+	#Защита от магии: 0.30 = магия наносит на 30% меньше, 1.0 = магия не действует
+	#Range: 0.0 ~ 1.0
+	magicResistance = 0.15
+	#Невосприимчивость к стрелам и другим обычным снарядам: true / false
+	projectileImmune = false
+	#То же для магических снарядов (огненный шар, магическая стрела)
+	spellProjectileImmune = false
+	#Восстановление здоровья в секунду
+	#Range: 0.0 ~ 100000.0
+	healthRegenPerSecond = 1.0
+	#Сколько здоровья восстанавливает каждый удар босса по цели
+	#Range: 0.0 ~ 100000.0
+	healOnHit = 4.0
+	#Дополнительно: доля нанесённого ударом урона, которая лечит босса (0.25 = 25%)
+	#Range: 0.0 ~ 10.0
+	healOnHitPercent = 0.1
+	#Базовый урон удара (броня его снижает)
+	#Range: 0.0 ~ 100000.0
+	meleeBaseDamage = 8.0
+	#Урон удара в долях от максимального здоровья цели (0.10 = 10%), броню игнорирует
+	#Range: 0.0 ~ 1.0
+	meleePercentDamage = 0.05
+	#Пауза между ударами в тиках (20 тиков = 1 секунда)
+	#Range: 5 ~ 1200
+	meleeCooldownTicks = 32
+	#Сопротивление замедлениям: 0 = нет, 1.0 = замедлить нельзя
+	#Range: 0.0 ~ 1.0
+	slowResistance = 0.3
+	#Сопротивление вредным эффектам: 0.4 = на 40% короче и слабее, 1.0 = не действуют
+	#Range: 0.0 ~ 1.0
+	effectResistance = 0.2
+	#Сопротивление отбрасыванию (0 - 1)
+	#Range: 0.0 ~ 1.0
+	knockbackResistance = 0.8
+	#Скорость ходьбы (у зомби 0.23)
+	#Range: 0.01 ~ 2.0
+	movementSpeed = 0.27
+	#Сила заклинаний: 1.0 = обычная, 1.5 = в полтора раза сильнее
+	#Range: 0.0 ~ 100.0
+	spellPower = 1.0
+	#Скорость произнесения заклинаний: 1.0 = обычная, больше = быстрее (предел около 1.9)
+	#Range: 0.1 ~ 1.95
+	castSpeed = 1.0
+	#Пауза между обычными заклинаниями в секундах. Мана у босса бесконечная, перезарядки у заклинаний нет
+	#Range: 0.0 ~ 600.0
+	spellDelaySeconds = 3.5
+	#Одно попадание заклинанием не снимет больше этой доли здоровья цели (защита от убийства с одного удара). 1.0 = без ограничения
+	#Range: 0.01 ~ 1.0
+	maxSpellHitPercent = 0.2
+	#Весь урон босса по одной цели за секунду не превысит эту долю её здоровья. 1.0 = без ограничения
+	#Range: 0.01 ~ 1.0
+	maxDamagePerSecondPercent = 0.38
+	#Перезарядка защитного плаща в секундах
+	#Range: 0.0 ~ 3600.0
+	shroudCooldownSeconds = 24.0
+	#Атакующие заклинания: "мод:заклинание; уровень; вес". Чем больше вес, тем чаще
+	attackSpells = ["irons_spellbooks:guiding_bolt; 5; 10", "irons_spellbooks:divine_smite; 3; 8", "irons_spellbooks:sunbeam; 2; 7", "irons_spellbooks:wisp; 5; 6", "irons_spellbooks:magic_missile; 5; 8", "irons_spellbooks:magic_arrow; 3; 5"]
+	#Лечение (используется, когда здоровье ниже 70%)
+	healSpells = ["irons_spellbooks:heal; 8; 10", "irons_spellbooks:healing_circle; 4; 4", "irons_spellbooks:greater_heal; 1; 1"]
+	#Усиления на себя
+	buffSpells = ["irons_spellbooks:fortify; 4; 5", "irons_spellbooks:haste; 2; 5"]
+	#Заклинания, которые босс мгновенно накладывает на себя перед каждым ударом
+	buffsBeforeMelee = []
+	#Комбинации: заклинания через знак +, выполняются подряд
+	combos = ["irons_spellbooks:guiding_bolt; 4 + irons_spellbooks:sunbeam; 2"]
+
+#Фаза 2. Глас бездны: фиолетовый облик, потусторонняя магия, грозовые усиления, огонь
+[phase2]
+	#Здоровье на этой фазе. Больше 1024 работает только с модом AttributeFix (в сборке он есть)
+	#Range: 1.0 ~ 1000000.0
+	health = 800.0
+	#Броня (у полного незеритового комплекта 20)
+	#Range: 0.0 ~ 1000.0
+	armor = 14.0
+	#Твёрдость брони (у незеритового комплекта 12)
+	#Range: 0.0 ~ 1000.0
+	armorToughness = 6.0
+	#Защита от магии: 0.30 = магия наносит на 30% меньше, 1.0 = магия не действует
+	#Range: 0.0 ~ 1.0
+	magicResistance = 0.3
+	#Невосприимчивость к стрелам и другим обычным снарядам: true / false
+	projectileImmune = true
+	#То же для магических снарядов (огненный шар, магическая стрела)
+	spellProjectileImmune = false
+	#Восстановление здоровья в секунду
+	#Range: 0.0 ~ 100000.0
+	healthRegenPerSecond = 1.5
+	#Сколько здоровья восстанавливает каждый удар босса по цели
+	#Range: 0.0 ~ 100000.0
+	healOnHit = 6.0
+	#Дополнительно: доля нанесённого ударом урона, которая лечит босса (0.25 = 25%)
+	#Range: 0.0 ~ 10.0
+	healOnHitPercent = 0.15
+	#Базовый урон удара (броня его снижает)
+	#Range: 0.0 ~ 100000.0
+	meleeBaseDamage = 10.0
+	#Урон удара в долях от максимального здоровья цели (0.10 = 10%), броню игнорирует
+	#Range: 0.0 ~ 1.0
+	meleePercentDamage = 0.07
+	#Пауза между ударами в тиках (20 тиков = 1 секунда)
+	#Range: 5 ~ 1200
+	meleeCooldownTicks = 28
+	#Сопротивление замедлениям: 0 = нет, 1.0 = замедлить нельзя
+	#Range: 0.0 ~ 1.0
+	slowResistance = 0.6
+	#Сопротивление вредным эффектам: 0.4 = на 40% короче и слабее, 1.0 = не действуют
+	#Range: 0.0 ~ 1.0
+	effectResistance = 0.4
+	#Сопротивление отбрасыванию (0 - 1)
+	#Range: 0.0 ~ 1.0
+	knockbackResistance = 1.0
+	#Скорость ходьбы (у зомби 0.23)
+	#Range: 0.01 ~ 2.0
+	movementSpeed = 0.29
+	#Сила заклинаний: 1.0 = обычная, 1.5 = в полтора раза сильнее
+	#Range: 0.0 ~ 100.0
+	spellPower = 1.15
+	#Скорость произнесения заклинаний: 1.0 = обычная, больше = быстрее (предел около 1.9)
+	#Range: 0.1 ~ 1.95
+	castSpeed = 1.1
+	#Пауза между обычными заклинаниями в секундах. Мана у босса бесконечная, перезарядки у заклинаний нет
+	#Range: 0.0 ~ 600.0
+	spellDelaySeconds = 2.8
+	#Одно попадание заклинанием не снимет больше этой доли здоровья цели (защита от убийства с одного удара). 1.0 = без ограничения
+	#Range: 0.01 ~ 1.0
+	maxSpellHitPercent = 0.26
+	#Весь урон босса по одной цели за секунду не превысит эту долю её здоровья. 1.0 = без ограничения
+	#Range: 0.01 ~ 1.0
+	maxDamagePerSecondPercent = 0.45
+	#Перезарядка защитного плаща в секундах
+	#Range: 0.0 ~ 3600.0
+	shroudCooldownSeconds = 19.0
+	#Атакующие заклинания: "мод:заклинание; уровень; вес". Чем больше вес, тем чаще
+	attackSpells = ["irons_spellbooks:sonic_boom; 2; 7", "irons_spellbooks:eldritch_blast; 3; 10", "irons_spellbooks:sculk_tentacles; 3; 7", "irons_spellbooks:fireball; 3; 5", "irons_spellbooks:firebolt; 6; 8", "irons_spellbooks:flaming_barrage; 4; 7", "irons_spellbooks:blaze_storm; 5; 5", "irons_spellbooks:magma_bomb; 4; 5", "irons_spellbooks:raise_hell; 3; 5", "irons_spellbooks:heat_surge; 4; 4", "irons_spellbooks:scorch; 5; 5"]
+	#Лечение (используется, когда здоровье ниже 70%)
+	healSpells = []
+	#Усиления на себя
+	buffSpells = ["irons_spellbooks:charge; 3; 8", "irons_spellbooks:thunderstorm; 4; 6"]
+	#Заклинания, которые босс мгновенно накладывает на себя перед каждым ударом
+	buffsBeforeMelee = []
+	#Комбинации: заклинания через знак +, выполняются подряд
+	combos = ["irons_spellbooks:sculk_tentacles; 3 + irons_spellbooks:sonic_boom; 2", "irons_spellbooks:heat_surge; 4 + irons_spellbooks:scorch; 5", "irons_spellbooks:charge; 3 + irons_spellbooks:flaming_barrage; 4"]
+
+#Фаза 3. Угасшая душа: меч и все школы магии
+[phase3]
+	#Здоровье на этой фазе. Больше 1024 работает только с модом AttributeFix (в сборке он есть)
+	#Range: 1.0 ~ 1000000.0
+	health = 1000.0
+	#Броня (у полного незеритового комплекта 20)
+	#Range: 0.0 ~ 1000.0
+	armor = 18.0
+	#Твёрдость брони (у незеритового комплекта 12)
+	#Range: 0.0 ~ 1000.0
+	armorToughness = 10.0
+	#Защита от магии: 0.30 = магия наносит на 30% меньше, 1.0 = магия не действует
+	#Range: 0.0 ~ 1.0
+	magicResistance = 0.35
+	#Невосприимчивость к стрелам и другим обычным снарядам: true / false
+	projectileImmune = false
+	#То же для магических снарядов (огненный шар, магическая стрела)
+	spellProjectileImmune = false
+	#Восстановление здоровья в секунду
+	#Range: 0.0 ~ 100000.0
+	healthRegenPerSecond = 2.0
+	#Сколько здоровья восстанавливает каждый удар босса по цели
+	#Range: 0.0 ~ 100000.0
+	healOnHit = 10.0
+	#Дополнительно: доля нанесённого ударом урона, которая лечит босса (0.25 = 25%)
+	#Range: 0.0 ~ 10.0
+	healOnHitPercent = 0.25
+	#Базовый урон удара (броня его снижает)
+	#Range: 0.0 ~ 100000.0
+	meleeBaseDamage = 12.0
+	#Урон удара в долях от максимального здоровья цели (0.10 = 10%), броню игнорирует
+	#Range: 0.0 ~ 1.0
+	meleePercentDamage = 0.11
+	#Пауза между ударами в тиках (20 тиков = 1 секунда)
+	#Range: 5 ~ 1200
+	meleeCooldownTicks = 22
+	#Сопротивление замедлениям: 0 = нет, 1.0 = замедлить нельзя
+	#Range: 0.0 ~ 1.0
+	slowResistance = 0.8
+	#Сопротивление вредным эффектам: 0.4 = на 40% короче и слабее, 1.0 = не действуют
+	#Range: 0.0 ~ 1.0
+	effectResistance = 0.6
+	#Сопротивление отбрасыванию (0 - 1)
+	#Range: 0.0 ~ 1.0
+	knockbackResistance = 1.0
+	#Скорость ходьбы (у зомби 0.23)
+	#Range: 0.01 ~ 2.0
+	movementSpeed = 0.33
+	#Сила заклинаний: 1.0 = обычная, 1.5 = в полтора раза сильнее
+	#Range: 0.0 ~ 100.0
+	spellPower = 1.2
+	#Скорость произнесения заклинаний: 1.0 = обычная, больше = быстрее (предел около 1.9)
+	#Range: 0.1 ~ 1.95
+	castSpeed = 1.25
+	#Пауза между обычными заклинаниями в секундах. Мана у босса бесконечная, перезарядки у заклинаний нет
+	#Range: 0.0 ~ 600.0
+	spellDelaySeconds = 2.5
+	#Одно попадание заклинанием не снимет больше этой доли здоровья цели (защита от убийства с одного удара). 1.0 = без ограничения
+	#Range: 0.01 ~ 1.0
+	maxSpellHitPercent = 0.3
+	#Весь урон босса по одной цели за секунду не превысит эту долю её здоровья. 1.0 = без ограничения
+	#Range: 0.01 ~ 1.0
+	maxDamagePerSecondPercent = 0.5
+	#Перезарядка защитного плаща в секундах
+	#Range: 0.0 ~ 3600.0
+	shroudCooldownSeconds = 16.0
+	#Атакующие заклинания: "мод:заклинание; уровень; вес". Чем больше вес, тем чаще
+	attackSpells = []
+	#Лечение (используется, когда здоровье ниже 70%)
+	healSpells = ["irons_spellbooks:heal; 10; 10", "irons_spellbooks:ray_of_siphoning; 5; 6"]
+	#Усиления на себя
+	buffSpells = ["irons_spellbooks:thunderstorm; 5; 5", "irons_spellbooks:oakskin; 4; 5", "irons_spellbooks:haste; 4; 5"]
+	#Заклинания, которые босс мгновенно накладывает на себя перед каждым ударом
+	buffsBeforeMelee = ["irons_spellbooks:echoing_strikes; 3", "irons_spellbooks:charge; 3"]
+	#Комбинации: заклинания через знак +, выполняются подряд
+	combos = ["irons_spellbooks:root; 5 + irons_spellbooks:lightning_bolt; 6 + irons_spellbooks:lightning_lance; 5", "irons_spellbooks:arcane_shackle; 4 + irons_spellbooks:flaming_barrage; 5", "irons_spellbooks:frostwave; 5 + irons_spellbooks:raise_hell; 4", "irons_spellbooks:sculk_tentacles; 4 + irons_spellbooks:sonic_boom; 3", "irons_spellbooks:slow; 5 + irons_spellbooks:sunbeam; 4 + irons_spellbooks:divine_smite; 5", "irons_spellbooks:blood_step; 4 + irons_spellbooks:blood_slash; 8", "irons_spellbooks:teleport; 4 + irons_spellbooks:shockwave; 6", "irons_spellbooks:frost_step; 5 + irons_spellbooks:cone_of_cold; 6", "irons_spellbooks:gravity_fissure; 5 + irons_spellbooks:chain_lightning; 8", "irons_spellbooks:earthquake; 6 + irons_spellbooks:ice_spikes; 8"]
+
+#Третья фаза: заклинания целых модов и ультимейты
+[phase3_magic]
+	#Из каких модов босс берёт все заклинания подряд
+	allSpellsFrom = ["irons_spellbooks"]
+	#Уровень этих заклинаний (не выше максимального у самого заклинания)
+	#Range: 1 ~ 100
+	allSpellsLevel = 5
+	#Заклинания, которые босс не использует: в бою они бесполезны (порталы, призыв лошади) или рассчитаны только на игрока
+	blacklist = ["irons_spellbooks:none", "irons_spellbooks:portal", "irons_spellbooks:recall", "irons_spellbooks:summon_ender_chest", "irons_spellbooks:summon_horse", "irons_spellbooks:spectral_hammer", "irons_spellbooks:touch_dig", "irons_spellbooks:pocket_dimension", "irons_spellbooks:planar_sight", "irons_spellbooks:invisibility", "irons_spellbooks:wololo", "irons_spellbooks:sacrifice", "irons_spellbooks:throw", "irons_spellbooks:angel_wing", "irons_spellbooks:spider_aspect", "irons_spellbooks:gluttony", "irons_spellbooks:cleanse", "irons_spellbooks:heartstop", "irons_spellbooks:greater_heal", "irons_spellbooks:evasion", "irons_spellbooks:abyssal_shroud", "irons_spellbooks:telekinesis"]
+	#Из каких модов брать ультимейты. Перед каждым босс произносит речь
+	ultimatesFrom = ["grandsigil"]
+	#Уровень ультимейтов (1 - 5)
+	#Range: 1 ~ 100
+	ultimateLevel = 2
+	#Пауза между ультимейтами в секундах
+	#Range: 0.0 ~ 3600.0
+	ultimateDelaySeconds = 16.0
+	#Сколько секунд босс говорит перед ультимейтом
+	#Range: 0.0 ~ 60.0
+	ultimateSpeechSeconds = 3.5
+	#Шанс, что вместо одного заклинания будет комбинация (на всех фазах)
+	#Range: 0.0 ~ 1.0
+	comboChance = 0.35
+	#Пауза между заклинаниями внутри комбинации в тиках
+	#Range: 0 ~ 200
+	comboGapTicks = 4
+	#Сколько тиков босс держит непрерывные заклинания (дыхание, лучи)
+	#Range: 10 ~ 1200
+	maxChannelTicks = 60
+
+#Речь босса. Строки можно менять, удалять и добавлять
+[speech]
+	#Появление
+	intro = ["Свет, которому ты молишься, зажёг я. И я же его погасил."]
+	#Первая фаза
+	phase1 = ["Исповедуйся. Тишина выслушает.", "Я исцелил тысячи. Их могилы ухожены.", "Молитва не щит. Она лишь учит падать на колени.", "Твоя вера громче твоего меча. И так же бесполезна."]
+	#Переход во вторую фазу
+	phase2_start = ["Молитвы кончились. Послушай то, что отвечало мне из темноты."]
+	#Вторая фаза
+	phase2 = ["Бездна не смотрит в ответ. Она узнаёт своих.", "Слышишь шёпот? Это не я говорю.", "Огонь очищает. Пепел прощает. Я не умею ни того, ни другого.", "Чем ярче пламя, тем честнее тень за спиной."]
+	#Переход в третью фазу
+	phase3_start = ["Мы, люди, хрупкие и смертные. Однако, даже когда нас ранят или мучат, в нас всё равно не угасает жажда жизни."]
+	#Третья фаза
+	phase3 = ["Каждый твой шаг уже был чьим-то последним.", "Меч помнит всех. Он запомнит и тебя.", "Не бойся конца. Бойся того, что он не наступит.", "Ты сражаешься за рассвет. Я его хоронил."]
+	#Игрок ударил босса под плащом
+	shroud = ["Ты ударил собственную тень.", "Тьма возвращает долги."]
+	#Босс убил игрока
+	player_killed = ["Ещё один огонёк. Спи.", "Не стыдись. Все угасают.", "Возвращайся, когда научишься умирать молча."]
+	#Гибель босса
+	death = ["Наконец-то... тихо. Возьми мою душу. Она тяжелее, чем кажется."]
+	#Перед ультимейтом, для которого нет своей речи
+	ultimate_common = ["Знание не спасает. Оно лишь объясняет, почему ты падаешь.", "Мир держится на одном слове. Я его помню.", "Смотри внимательно. Мудрость приходит один раз, и всегда поздно."]
+	#Речь перед конкретным ультимейтом: "мод:заклинание = текст"
+	ultimate = ["grandsigil:grand_sigil = Круг замкнут не для того, чтобы удержать зло. Он держит надежду. Внутри.", "grandsigil:sunfall = Вы поклонялись солнцу за то, что оно далеко. Я сокращу расстояние.", "grandsigil:skybreak = Небо не вечно. Оно просто ещё ни разу не ломалось при тебе.", "grandsigil:world_tree = Корни пьют из мёртвых, чтобы ветви тянулись к свету. Так растёт всё великое.", "grandsigil:heaven_gate = Врата открыты для всех. Никто не спросил, что ждёт за ними.", "grandsigil:the_gaze = Ты искал истину всю жизнь. Теперь она смотрит на тебя.", "grandsigil:voidgrip = Земля держит тебя из привычки. Привычки проходят.", "grandsigil:colosseum = Любая жизнь это арена. Разница лишь в том, видишь ли ты стены.", "grandsigil:caldera = Гора терпела тысячу лет. Терпение и есть самый долгий гнев.", "grandsigil:reckoning = Я держу в ладонях звезду. Она тоже думала, что будет гореть всегда.", "grandsigil:black_coffin = Четыре стены, крышка и тишина. Всё, что человеку нужно на самом деле.", "grandsigil:thousand_blades = У каждого клинка было имя и хозяин. Осталась только сталь.", "grandsigil:phoenix = Возродиться легко. Попробуй помнить, ради чего.", "grandsigil:thunder_dragon = Гром не угроза. Гром это эхо того, что уже случилось.", "grandsigil:full_bloom = Красота расцветает на могилах охотнее, чем в садах.", "grandsigil:ice_age = Холод не жесток. Он просто останавливает всё лишнее.", "grandsigil:crimson_threads = Все связаны. Потяни за одну нить, и распустится целый мир.", "grandsigil:dimension_cut = Между тем, кто ты есть, и тем, кем ты станешь, один разрез.", "grandsigil:stilled_world = Вы просите мгновение остановиться. Смотри, каково оно внутри.", "grandsigil:worldspine = Даже горы когда-то стояли на коленях. Потом встали.", "grandsigil:geode_heart = Самое прекрасное растёт в темноте, где на него никто не смотрит.", "grandsigil:maelstrom = Плыть против течения благородно. Глубина ценит благородных.", "grandsigil:sea_dragon = Море помнит всё, что вы в нём утопили. И возвращает.", "grandsigil:five_elements_mountain = Гордость поднимает человека высоко. Гора напомнит, где земля.", "grandsigil:gashadokuro = Голодные мертвецы не злы. Их просто забыли накормить.", "grandsigil:garuda = Свобода есть у того, кто смотрит сверху. Остальным остаётся ветер.", "grandsigil:storm_wings = Крылья не делают ангелом. Они лишь дают больше высоты для падения."]
+

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:iron_ingot"
+    },
+    "title": {
+      "text": "Холодное железо"
+    },
+    "subtitle": {
+      "text": ""
+    },
+    "description": [
+      "Без железа в этих землях долго не живут."
+    ],
+    "groups": {
+      "Main": {
+        "position": [
+          60,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {},
+  "dependencies": [
+    "af_start"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:item",
+      "item": "minecraft:iron_ingot",
+      "amount": 10
+    }
+  },
+  "rewards": {
+    "r1": {
+      "type": "heracles:xp",
+      "xptype": "level",
+      "amount": 3
+    },
+    "r2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    }
+  }
+}
