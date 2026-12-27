@@ -1,0 +1,20 @@
+{
+    "type": "skilltree:crafting_shaped",
+    "pattern": [
+        "OOO",
+        "OXO",
+        "OOO"
+    ],
+    "key": {
+        "X": {
+            "item": "apotheosis:gem_dust"
+        },
+        "O": {
+            "item": "minecraft:book"
+        }
+    },
+    "result": {
+        "item": "apotheosis:improved_scrap_tome",
+        "count": 8
+    }
+}

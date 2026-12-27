@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:netherite_scrap"
+    },
+    "title": {
+      "text": "Незеритовое чудовище"
+    },
+    "subtitle": {
+      "text": ""
+    },
+    "description": [
+      "Первый великий враг Cataclysm.",
+      "Его здоровье удвоено."
+    ],
+    "groups": {
+      "Main": {
+        "position": [
+          300,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {},
+  "dependencies": [
+    "af_gob"
+  ],
+  "tasks": {
+    "t1": {
+      "type": "heracles:kill_entity",
+      "entity": {
+        "type": "cataclysm:netherite_monstrosity"
+      },
+      "amount": 1
+    }
+  },
+  "rewards": {
+    "r1": {
+      "type": "heracles:xp",
+      "xptype": "level",
+      "amount": 20
+    },
+    "r2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_ingot",
+        "count": 2
+      }
+    }
+  }
+}

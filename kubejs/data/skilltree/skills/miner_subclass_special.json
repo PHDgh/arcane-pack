@@ -1,0 +1,61 @@
+{
+  "id": "skilltree:miner_subclass_special",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:crit_damage",
+      "id": "976b9881-9572-4636-815d-9863dd7901b6",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "item_condition": {
+          "tag_id": "curios:ring",
+          "type": "skilltree:tag"
+        },
+        "type": "skilltree:has_item_equipped"
+      }
+    }
+  ],
+  "directConnections": [],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/alchemist_subclass_special_1.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "title": "Sharp Ring",
+  "titleColor": "",
+  "positionX": -422.385,
+  "positionY": -0.007,
+  "buttonSize": 20,
+  "isStartingPoint": false,
+  "description": [
+    {
+      "f_131101_": {
+        "f_131257_": 8092645
+      },
+      "translate": "living_condition.skilltree.has_item_equipped",
+      "with": [
+        {
+          "translate": "attribute.modifier.plus.1",
+          "with": [
+            "25",
+            {
+              "translate": "attributeslib:crit_damage"
+            }
+          ]
+        },
+        {
+          "translate": "living_condition.skilltree.has_item_equipped.target.you"
+        },
+        {
+          "translate": "item_tag.curios:ring"
+        }
+      ]
+    }
+  ]
+}

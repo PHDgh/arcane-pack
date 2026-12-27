@@ -1,0 +1,22 @@
+{
+    "type": "skilltree:crafting_shaped",
+    "pattern": [
+        "APA",
+        "PSP",
+        "APA"
+    ],
+    "key": {
+        "A": {
+            "item": "create:andesite_alloy"
+        },
+        "P": {
+            "tag": "minecraft:planks"
+        },
+        "S": {
+            "tag": "forge:stone"
+        }
+    },
+    "result": {
+        "item": "create:crushing_wheel"
+    }
+}

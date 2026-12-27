@@ -1,0 +1,20 @@
+{
+    "type": "skilltree:crafting_shapeless",
+    "ingredients": [
+        {
+            "tag": "forge:plates/gold"
+        },
+        {
+            "item": "create:cogwheel"
+        },
+        {
+            "item": "create:large_cogwheel"
+        },
+        {
+            "tag": "forge:nuggets/iron"
+        }
+    ],
+    "result": {
+        "item": "create:precision_mechanism"
+    }
+}

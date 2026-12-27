@@ -1,0 +1,1 @@
+handson_vanilla:crafting_table@handson_vanilla:crafting_table=0.89666605,0.30699056,0.8230226,23.960485
