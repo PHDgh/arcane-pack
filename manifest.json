@@ -1,6 +1,6 @@
 {
-  "version": "0_2_2",
-  "published": "2026-12-27T13:53:13.045Z",
+  "version": "0_2_3",
+  "published": "2026-12-27T14:29:28.295Z",
   "files": [
     {
       "path": "mods/AltOriginGui-forge-1.20.1-1.1.2.jar",
@@ -873,6 +873,18 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/0f513ac599205bacabcc1ecb6b347b54da9871769e27fd2bb4c116ac76b1fccc.bin"
     },
     {
+      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar",
+      "sha256": "e6f12390a9ff26bae1afa01693ccd9c72b759a0a803b967bce9ece8e6908447b",
+      "size": 1351422,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/e6f12390a9ff26bae1afa01693ccd9c72b759a0a803b967bce9ece8e6908447b.bin"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.20.1-1.5.52.2559.jar",
+      "sha256": "04513ac53546b0fa3699aca3d07ca98ae67eadc04210407b0f65d1d87946fe4f",
+      "size": 1819319,
+      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/04513ac53546b0fa3699aca3d07ca98ae67eadc04210407b0f65d1d87946fe4f.bin"
+    },
+    {
       "path": "mods/sparsestructures-forge-1.20.1-3.0.jar",
       "sha256": "7cdd38cf72aa764cccc98c8626b434f05a488a23a1339c2b0a0de6a7edec5435",
       "size": 121055,
@@ -889,12 +901,6 @@
       "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b",
       "size": 520148,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b.bin"
-    },
-    {
-      "path": "mods/travelersbackpack-forge-1.20.1-9.1.61.jar",
-      "sha256": "7b06c822b39ca0f7ef2a202d6df52a86dcd4c7b41a9400dcfe9aa767c4a99c37",
-      "size": 1490708,
-      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/7b06c822b39ca0f7ef2a202d6df52a86dcd4c7b41a9400dcfe9aa767c4a99c37.bin"
     },
     {
       "path": "mods/traveloptics-7.2.0-1.20.1.jar",
