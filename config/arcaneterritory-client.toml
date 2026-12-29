@@ -1,0 +1,12 @@
+#Показывать своего персонажа со стороны, пока он раскрывает территорию / third person camera while you cast
+castCamera = true
+#Короткие вспышки и чёрно-белые кадры / flashes and inverted frames
+flashes = true
+#Тряска камеры / camera shake
+shake = true
+#Надпись при раскрытии / title when the territory opens
+title = true
+#Сила затемнения обзора во время каста, 0-1 / how dark the view gets during the cast
+#Range: 0.0 ~ 1.0
+darkness = 1.0
+

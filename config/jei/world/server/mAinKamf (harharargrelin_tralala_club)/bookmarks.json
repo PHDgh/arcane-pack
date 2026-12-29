@@ -1,4 +1,9 @@
 [
   {"version":1},
-  {"type":"item_stack","value":"{Count:1b,id:\"vampirism:altar_inspiration\"}"}
+  {"type":"item_stack","value":"{Count:1b,id:\"vampirism:altar_inspiration\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"irons_spellbooks:wayward_compass\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"relics:amphibian_boot\",tag:{abilities:{gills:{points:0,stats:{chance:0.05927d}},slipping:{points:0,stats:{duration:22.69898d,speed:0.00994d}},swimming:{points:0,stats:{duration:18.09779d,speed:0.00528d}}}}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"irons_spellbooks:scroll\",tag:{\"irons_spellbooks:spell_container\":{data:[{id:\"traveloptics:axe_of_the_doomed\",index:0,level:1,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:brush\",tag:{Damage:0}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:feather\"}"}
 ]

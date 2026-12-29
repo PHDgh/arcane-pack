@@ -145,8 +145,8 @@
     "weed_crop_jade": true,
     "unidentified_crop_name": true
   },
-  "gravestone": {
-    "grave": true
+  "corpse": {
+    "corpse": true
   },
   "goety_revelation": {
     "rune_reactor_id": true,
