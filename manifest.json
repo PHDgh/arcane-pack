@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "published": "2026-12-29T00:50:48.140Z",
+  "version": "1.0.2",
+  "published": "2026-12-30T00:09:53.000Z",
   "game": {
     "mc": "1.20.1",
     "forge": "47.4.32"
@@ -1046,9 +1046,9 @@
     },
     {
       "path": "config/handson_delight.properties",
-      "sha256": "9061effe911df37f14525736cf12e226c46efed660a95f5acfe0a36453b10ddf",
-      "size": 4294,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/handson_delight.properties"
+      "sha256": "c730f5da68f4295d07724bd479a8de29e24c3a7931d8b68f8f242634c7d75963",
+      "size": 4275,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/1a4655f8352cd353068ed00b767b7b088d8350de9836296e8566b42eebfdb551/config/handson_delight.properties"
     },
     {
       "path": "config/handson_vanilla-book.properties",
@@ -1058,9 +1058,9 @@
     },
     {
       "path": "config/handson_vanilla.properties",
-      "sha256": "d5456b169a425814d5fb2b6a8e67c10fb13eae3a2ac787a437f2ace6acf65e17",
-      "size": 1929,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/handson_vanilla.properties"
+      "sha256": "9f04a2796fc3cfa35224cbfdee817d4b04af61585583009cece12b2d3edc2152",
+      "size": 1915,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/1a4655f8352cd353068ed00b767b7b088d8350de9836296e8566b42eebfdb551/config/handson_vanilla.properties"
     },
     {
       "path": "config/handsonextras.properties",
@@ -2168,9 +2168,9 @@
     },
     {
       "path": "config/xaero/minimap/profiles/default.cfg",
-      "sha256": "f9ce478a7263a91a9234e4b6414fce1e4b1a62968350d0557d594d1ff78bab74",
-      "size": 3922,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/xaero/minimap/profiles/default.cfg"
+      "sha256": "5a5c0a25fb3cca39c8b36704edbb4902ea2459d495af906eea447f6b7ccdab5c",
+      "size": 3921,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/1a4655f8352cd353068ed00b767b7b088d8350de9836296e8566b42eebfdb551/config/xaero/minimap/profiles/default.cfg"
     },
     {
       "path": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
