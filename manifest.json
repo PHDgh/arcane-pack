@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "published": "2026-12-30T00:09:53.000Z",
+  "version": "1.1.0",
+  "published": "2026-12-31T19:56:34.000Z",
   "game": {
     "mc": "1.20.1",
     "forge": "47.4.32"
@@ -476,9 +476,9 @@
     },
     {
       "path": "config/defaultoptions/keybindings.txt",
-      "sha256": "7882a834dc1b3baf5eaafe9ecb3bc7d9796fbfd479ee82ec712f400a74e79089",
-      "size": 18428,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/defaultoptions/keybindings.txt"
+      "sha256": "e3272867c668d50f641d9fd2d7faab05203a086f43c31d7872b2de16aa4b0e41",
+      "size": 18221,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/config/defaultoptions/keybindings.txt"
     },
     {
       "path": "config/drippyloadingscreen/options.txt",
@@ -674,9 +674,9 @@
     },
     {
       "path": "config/endsoul.toml",
-      "sha256": "3e024257ad68a86df432cfccba4f0b64eba8d1047a2e8b5c0167f37bb8c486d7",
-      "size": 26674,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/endsoul.toml"
+      "sha256": "cb0495214ebbfdec797a477beb16ce74593f3e6c2911560450e73d31270e63e9",
+      "size": 27066,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/config/endsoul.toml"
     },
     {
       "path": "config/entityculling.json",
@@ -1160,9 +1160,9 @@
     },
     {
       "path": "config/heracles/tutorial.html",
-      "sha256": "f0d12453976a75a5253098966c23f713590f8e799e8837ada64304ceb33226c6",
-      "size": 1209,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/heracles/tutorial.html"
+      "sha256": "b3132488bd29e42689ddd43e5dc75da1d4445e1062fb2940f52c8aa8ff11e22f",
+      "size": 1037,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/config/heracles/tutorial.html"
     },
     {
       "path": "config/herbalbrews.toml",
@@ -1289,6 +1289,12 @@
       "sha256": "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88",
       "size": 52,
       "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/36eed5a05d2940463bd7875e182b22a55bbbaa325bc269dcc7ecffe1ee2c09cf/config/inline/client-config.toml"
+    },
+    {
+      "path": "config/inventoryprofilesnext/inventoryprofiles.json",
+      "sha256": "c57690c46f26081f80fd2c58cb030f16cb9351f9dd1e809a58e2d4f2da767d58",
+      "size": 324,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/config/inventoryprofilesnext/inventoryprofiles.json"
     },
     {
       "path": "config/irons_spellbooks-client.toml",
@@ -6223,6 +6229,12 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/89b1177ac6fd87f14adffbc1ae8bb5da56f7e22324936c62cc02c13e18e9cf13.bin"
     },
     {
+      "path": "mods/InventoryProfilesNext-forge-1.20-1.10.10.jar",
+      "sha256": "cc8a36d9623b720943447b19688705c85daeea40839c329468c1d4709f220045",
+      "size": 1455686,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/InventoryProfilesNext-forge-1.20-1.10.10.jar"
+    },
+    {
       "path": "mods/ItemProductionLib-1.20.1-1.0.2b-all.jar",
       "sha256": "ab0aab537f382600c2c40c44877890b8a6ce57b55e3d9816e167e51e0cf90d76",
       "size": 170932,
@@ -6415,16 +6427,40 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d.bin"
     },
     {
-      "path": "mods/arcane-questbook-1.0.0.jar",
-      "sha256": "dcf3b7273c719c12203915546ef7b9cba22fba59ab8193e906d5c1d5db81e334",
-      "size": 1988879,
-      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/dcf3b7273c719c12203915546ef7b9cba22fba59ab8193e906d5c1d5db81e334.bin"
+      "path": "mods/arcane-balance-1.0.0.jar",
+      "sha256": "b626f4393c131948710083114112f43d807a49ce3b9dc93a46a6df2549606490",
+      "size": 155654,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-balance-1.0.0.jar"
     },
     {
-      "path": "mods/arcane-smooth-1.1.0.jar",
-      "sha256": "152f0e131df13e58fc5d6e0d94788957abab664e9be1a48ee0ce1606fc9a949f",
-      "size": 23352,
-      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/152f0e131df13e58fc5d6e0d94788957abab664e9be1a48ee0ce1606fc9a949f.bin"
+      "path": "mods/arcane-questbook-1.1.0.jar",
+      "sha256": "850cf80ad1abf999531122fe6c2d9e65a15fdcd4f168a445308a40585d7c429a",
+      "size": 2970409,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-questbook-1.1.0.jar"
+    },
+    {
+      "path": "mods/arcane-smooth-1.1.1.jar",
+      "sha256": "a5f68453906187e77cd5a4acbc732df951c6fb9dae66c1befec0fdce1c157851",
+      "size": 25004,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-smooth-1.1.1.jar"
+    },
+    {
+      "path": "mods/arcane-territory-1.2.0.jar",
+      "sha256": "88c812e2c54050d16a09ae15c2ab437694b6503eeac856be9743dce159e96268",
+      "size": 5326539,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-territory-1.2.0.jar"
+    },
+    {
+      "path": "mods/arcane-trials-1.0.0.jar",
+      "sha256": "8eb8c52df7855a329254433d859a6211e31edac13c3c6f9f29df697e4986712b",
+      "size": 7136782,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-trials-1.0.0.jar"
+    },
+    {
+      "path": "mods/arcane-winter-1.0.0.jar",
+      "sha256": "6f57cc67ca9d2c94d7d84ac2fa5df264f912c034f71be2ad5ec01cdd9ae7148c",
+      "size": 2774076,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-winter-1.0.0.jar"
     },
     {
       "path": "mods/architectury-9.2.14-forge.jar",
@@ -6559,10 +6595,10 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb.bin"
     },
     {
-      "path": "mods/endsoul-1.1.0.jar",
-      "sha256": "2782b3ec80285c52527df96d6c91fd94931f560c917f5fea8f227695c66c4010",
-      "size": 4456206,
-      "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/2782b3ec80285c52527df96d6c91fd94931f560c917f5fea8f227695c66c4010.bin"
+      "path": "mods/endsoul-1.2.0.jar",
+      "sha256": "9834848b248e0c04861e85fafacaf4a4a820bdf98021d42d8ddaffa5ed4b19e0",
+      "size": 4479627,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/endsoul-1.2.0.jar"
     },
     {
       "path": "mods/entityculling-forge-1.12.3-mc1.20.1.jar",
@@ -6847,6 +6883,12 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/5d7e11f6e2218562ce75d60788fdcfc9ccf59e4532757c18bf37759d5fc739ee.bin"
     },
     {
+      "path": "mods/libIPN-forge-1.20-4.0.2.jar",
+      "sha256": "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6",
+      "size": 693301,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/libIPN-forge-1.20-4.0.2.jar"
+    },
+    {
       "path": "mods/lionfishapi-3.0.jar",
       "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
       "size": 101931,
@@ -6857,6 +6899,12 @@
       "sha256": "761b489b86de68d1d05fe516e68337c43858eb0bd4d1d1e8228f7b72a4d32d5a",
       "size": 4442849,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/761b489b86de68d1d05fe516e68337c43858eb0bd4d1d1e8228f7b72a4d32d5a.bin"
+    },
+    {
+      "path": "mods/mcef-forge-2.1.6-1.20.1.jar",
+      "sha256": "5c462342264ac89597891d5d4bcdf6b8134ce4cc5dd97894dbd87ecc197f0cb3",
+      "size": 218417,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/mcef-forge-2.1.6-1.20.1.jar"
     },
     {
       "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
@@ -7057,6 +7105,12 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/10d88807fbe2228c7d96c2b5f65fe19de627404911e9ea0feb4d1dc878179768.bin"
     },
     {
+      "path": "mods/unified-xaero-worldmap-2.2.1-1.20.1-forge.jar",
+      "sha256": "d5c74bebeb6c056e7b16a8df5d94ac6f86d223adc085450267e0df95c18a67cb",
+      "size": 628262,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/unified-xaero-worldmap-2.2.1-1.20.1-forge.jar"
+    },
+    {
       "path": "mods/vampirism_integrations-1.20.1-1.9.0-beta.1.jar",
       "sha256": "9f4638c30dc7fbf795ff58d3f04a7e9a0ed94a2ae8d0ca06b19282d5d6f26a5b",
       "size": 300547,
@@ -7073,6 +7127,12 @@
       "sha256": "57cd3f277b873f77336a76dd29dbc169732577a595b69d09cbf4e48fc4a01ae0",
       "size": 748210,
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/57cd3f277b873f77336a76dd29dbc169732577a595b69d09cbf4e48fc4a01ae0.bin"
+    },
+    {
+      "path": "mods/wanderersong-1.1.1.jar",
+      "sha256": "d9f76b608e5dda9383ea942d9306bb1e19838e77413445af4c7fa6f8709b4083",
+      "size": 591874,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/wanderersong-1.1.1.jar"
     },
     {
       "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
