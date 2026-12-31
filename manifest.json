@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "published": "2026-12-31T20:35:16.000Z",
+  "version": "1.1.2",
+  "published": "2026-12-31T21:16:45.000Z",
   "game": {
     "mc": "1.20.1",
     "forge": "47.4.32"
@@ -6457,10 +6457,10 @@
       "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-trials-1.0.0.jar"
     },
     {
-      "path": "mods/arcane-winter-1.0.0.jar",
-      "sha256": "6f57cc67ca9d2c94d7d84ac2fa5df264f912c034f71be2ad5ec01cdd9ae7148c",
-      "size": 2774076,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-winter-1.0.0.jar"
+      "path": "mods/arcane-winter-1.0.1.jar",
+      "sha256": "3ef1ecbe68c5da67d285fc7c673937db21c2db5964386e0282ea78b95188070f",
+      "size": 2774426,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/de2438207a1c33a586cb8b0b63b88e321da0249828cc2106e32bcb9a1896be66/mods/arcane-winter-1.0.1.jar"
     },
     {
       "path": "mods/architectury-9.2.14-forge.jar",
