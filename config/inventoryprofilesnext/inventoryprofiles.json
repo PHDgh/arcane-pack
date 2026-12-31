@@ -1,0 +1,20 @@
+{
+  "ModSettings": {
+    "first_run": false,
+    "enable_updates_check": false,
+    "enable_profiles": false,
+    "highlight_foused_items": {
+      "value": false
+    }
+  },
+  "GuiSettings": {
+    "enable_profiles_ui": false
+  },
+  "Hotkeys": {
+    "sort_inventory": {
+      "main": {
+        "keys": "Z"
+      }
+    }
+  }
+}

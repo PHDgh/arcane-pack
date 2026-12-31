@@ -323,3 +323,5 @@ key_key.goety.lich.lichForm:key.keyboard.comma:NONE
 key_key.goety.lich.laugh:key.keyboard.unknown:NONE
 key_key.goety.activate_curio:key.keyboard.page.down:NONE
 key_key.goety.dismiss:key.keyboard.unknown:NONE
+key_gui.xaero_pac_key_open_party_screen:key.keyboard.unknown:NONE
+key_gui.xaero_pac_key_open_menu:key.keyboard.0:NONE
