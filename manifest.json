@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "published": "2026-12-31T19:56:34.000Z",
+  "version": "1.1.1",
+  "published": "2026-12-31T20:35:16.000Z",
   "game": {
     "mc": "1.20.1",
     "forge": "47.4.32"
@@ -6427,10 +6427,10 @@
       "url": "https://github.com/PHDgh/arcane-pack/releases/download/arcane-files/b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d.bin"
     },
     {
-      "path": "mods/arcane-balance-1.0.0.jar",
-      "sha256": "b626f4393c131948710083114112f43d807a49ce3b9dc93a46a6df2549606490",
-      "size": 155654,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-balance-1.0.0.jar"
+      "path": "mods/arcane-balance-1.0.1.jar",
+      "sha256": "d3a390171717ae7a9d3e4126c7d41f7a6cc679bb98f84a5121c098700541fa74",
+      "size": 155929,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/00097784b008c33c7e513569efe49f946e8c90ecb0959b865000b2a1aadfbb02/mods/arcane-balance-1.0.1.jar"
     },
     {
       "path": "mods/arcane-questbook-1.1.0.jar",
@@ -6445,10 +6445,10 @@
       "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-smooth-1.1.1.jar"
     },
     {
-      "path": "mods/arcane-territory-1.2.0.jar",
-      "sha256": "88c812e2c54050d16a09ae15c2ab437694b6503eeac856be9743dce159e96268",
-      "size": 5326539,
-      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/3d9ae4244f894893fe92de0cda9c09a34878d027351c91b7d493fa9acae93ae7/mods/arcane-territory-1.2.0.jar"
+      "path": "mods/arcane-territory-1.2.1.jar",
+      "sha256": "209f5c0d67b50e72cb0d3d63134de41dcb1744877b58ce5115a586cfaee53754",
+      "size": 5326685,
+      "url": "https://raw.githubusercontent.com/PHDgh/arcane-pack/00097784b008c33c7e513569efe49f946e8c90ecb0959b865000b2a1aadfbb02/mods/arcane-territory-1.2.1.jar"
     },
     {
       "path": "mods/arcane-trials-1.0.0.jar",
